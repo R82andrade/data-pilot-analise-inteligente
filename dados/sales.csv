@@ -1,0 +1,2016 @@
+pedido_id,data,cliente,cidade,categoria,produto,quantidade,preco_unitario,status
+1862,2025-02-07,Gabi Rodrigues Costa,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+1448,2025-02-06,Paula Souza Ferreira,Curitiba,Eletrônicos,Smartwatch,1,499.90,Concluído
+915,2025-11-11,Carla Oliveira Rodrigues,Recife,Livros,Romance Nacional,1,49.90,Cancelado
+412,2025-04-15,Paula Pereira Pereira,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+479,2025-05-21,Gabi Oliveira Pereira,Belo Horizonte,Livros,Romance Nacional,1,49.90,concluído
+1812,2025-04-07,Carla Costa Almeida,Fortaleza,Livros,Romance Nacional,2,49.90,Concluído
+1554,2025-06-02,Lucas Almeida Pereira,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,concluído
+607,2025-05-17,Paula Santos Silva,Salvador,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+132,2025-08-28,Nina Santos Pereira,Campinas,Esporte,Halteres 10kg,2,249.90,concluído
+527,2025-04-04,Paula Ferreira Santos,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,concluído
+1085,2025-10-06,Paula Silva Pereira,Salvador,Livros,Livro de Dados,1,109.90,concluído
+289,2025-12-31,João Gomes Rodrigues,Belo Horizonte,Casa e Cozinha,Air Fryer,1,429.90,concluído
+176,2025-08-12,Paula Ferreira Pereira,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1313,2025-12-16,Lucas Ferreira Costa,Rio de Janeiro,Livros,Livro de Python,2,89.90,concluído
+625,2025-01-15,Iara Ferreira Pereira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+954,2025-02-10,Carla Souza Gomes,Rio de Janeiro,Livros,Livro de Python,1,89.90,concluído
+321,2025-12-31,Carla Souza Oliveira,Campinas,Beleza,Perfume 100ml,2,319.90,concluído
+312,2025-07-26,Karina Silva Silva,Campinas,Livros,Livro de Python,1,89.90,CONCLUÍDO
+402,2025-08-08,Diego Silva Costa,Rio de Janeiro,Livros,Romance Nacional,2,49.90,pendente
+1942,2025-10-06,Diego Santos Rodrigues,Curitiba,Livros,Livro de Dados,1,109.90,Concluído
+1213,2025-09-25,Maria Costa Santos,Rio de Janeiro,Eletrônicos,Smartwatch,2,499.90,concluído
+570,2025-07-30,Karina Santos Silva,Recife,Eletrônicos,Fone Bluetooth,3,199.90,cancelado
+1794,2025-10-21,Thiago Pereira Santos,Salvador,Beleza,Kit Skincare,2,159.90,concluído
+1090,2025-01-28,Thiago Almeida Silva,Belo Horizonte,Esporte,Bicicleta Urbana,1,1499.90,cancelado
+1475,2025-11-07,Felipe Rodrigues Ferreira,Rio de Janeiro,Livros,Romance Nacional,3,49.90,concluído
+1378,2025-04-23,Vera Almeida Santos,Porto Alegre,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1105,2025-11-08,Iara Souza Pereira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1986,2025-01-28,Heitor Pereira Silva,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,concluído
+531,2025-08-18,João Rodrigues Gomes,Rio de Janeiro,Esporte,Tênis de Corrida,3,399.90,concluído
+746,2025-10-28,Elisa Almeida Santos,Campinas,Casa e Cozinha,Air Fryer,1,429.90,concluído
+377,2025-04-19,Karina Costa Oliveira,São Paulo,Livros,Livro de Python,1,89.90,concluído
+487,2025-07-09,Iara Gomes Souza,Fortaleza,Livros,Livro de Dados,1,109.90,Pendente
+258,2025-06-26,Maria Rodrigues Pereira,Recife,Esporte,Bicicleta Urbana,3,1499.90,Concluído
+118,2025-12-31,Lucas Souza Gomes,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+708,2025-11-30,Lucas Rodrigues Gomes,Recife,Livros,Livro de Python,2,89.90,concluído
+254,2025-06-26,Lucas Almeida Pereira,Campinas,Livros,Romance Nacional,1,49.90,pendente
+938,2025-01-26,Heitor Costa Souza,Porto Alegre,Livros,Livro de Dados,2,109.90,concluído
+457,2025-08-30,Sofia Almeida Gomes,Curitiba,Eletrônicos,Caixa de Som,1,349.90,Cancelado
+1121,2025-07-27,Heitor Almeida Silva,Curitiba,Esporte,Halteres 10kg,2,249.90,concluído
+275,2025-02-13,Sofia Rodrigues Pereira,Curitiba,Livros,Livro de Python,2,89.90,concluído
+1570,2025-04-09,Carla Almeida Almeida,Salvador,Livros,Livro de Dados,1,109.90,concluído
+1976,2025-07-07,Nina Souza Costa,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1868,2025-04-08,Heitor Costa Souza,São Paulo,Esporte,Tapete de Yoga,1,119.90,concluído
+585,2025-04-27,João Silva Almeida,Campinas,Livros,Livro de Python,1,89.90,CONCLUÍDO
+536,2025-04-29,Rafael Souza Costa,Brasília,Esporte,Tapete de Yoga,1,119.90,concluído
+749,2025-07-25,Carla Almeida Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,Concluído
+1363,2025-05-13,Vera Costa Oliveira,Salvador,Livros,Romance Nacional,3,49.90,concluído
+1381,2025-10-11,Heitor Gomes Silva,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+284,2025-12-22,Maria Pereira Ferreira,Brasília,Esporte,Tapete de Yoga,1,119.90,Concluído
+459,2025-07-29,Gabi Santos Silva,Brasília,Livros,Livro de Dados,1,109.90,Cancelado
+1149,2025-11-16,Thiago Almeida Silva,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,Pendente
+661,2025-11-08,Carla Almeida Santos,Recife,Eletrônicos,Smartwatch,2,499.90,concluído
+735,2025-08-15,Bruno Oliveira Ferreira,Curitiba,Casa e Cozinha,Liquidificador,1,189.90,concluído
+977,2025-07-30,Karina Ferreira Almeida,Campinas,Livros,Romance Nacional,1,49.90,Concluído
+210,2025-07-26,Maria Oliveira Souza,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1365,2025-08-12,Paula Souza Rodrigues,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+239,2025-07-16,Ana Gomes Rodrigues,Rio de Janeiro,Beleza,Secador de Cabelo,2,229.90,concluído
+1416,2025-12-31,Elisa Silva Costa,Fortaleza,Esporte,Tapete de Yoga,1,119.90,cancelado
+1861,2025-10-09,João Santos Gomes,Brasília,Livros,Livro de Python,1,89.90,concluído
+1858,2025-10-25,Lucas Ferreira Costa,Salvador,Beleza,Secador de Cabelo,2,229.90,concluído
+11,2025-02-24,Iara Santos Ferreira,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1967,2025-07-29,Nina Gomes Souza,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+1165,2025-04-14,Sofia Pereira Almeida,Porto Alegre,Beleza,Perfume 100ml,2,319.90,concluído
+1486,2025-10-15,Nina Rodrigues Pereira,Fortaleza,Livros,Livro de Python,2,89.90,cancelado
+838,2025-09-24,Vera Costa Oliveira,Belo Horizonte,Livros,Livro de Python,1,89.90,Pendente
+114,2025-10-12,Nina Gomes Oliveira,Curitiba,Esporte,Halteres 10kg,1,249.90,concluído
+1954,2025-02-18,Elisa Souza Ferreira,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+414,2025-06-15,Gabi Santos Ferreira,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1185,2025-08-25,Maria Souza Costa,Brasília,Esporte,Tênis de Corrida,1,399.90,concluído
+135,2025-11-10,João Almeida Rodrigues,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1528,2025-10-16,João Almeida Costa,São Paulo,Esporte,Tênis de Corrida,1,399.90,pendente
+567,2025-06-05,Carla Ferreira Ferreira,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+385,2025-04-29,Ana Oliveira Pereira,Recife,Esporte,Bicicleta Urbana,1,1499.90,CONCLUÍDO
+1806,2025-04-15,Sofia Ferreira Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+173,2025-03-25,Karina Ferreira Almeida,Campinas,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1886,2025-08-16,Karina Silva Almeida,Curitiba,Livros,Livro de Dados,1,109.90,concluído
+1814,2025-04-26,Karina Silva Oliveira,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+355,2025-07-02,Otávio Oliveira Costa,Fortaleza,Esporte,Halteres 10kg,3,249.90,concluído
+183,2025-12-21,Sofia Pereira Rodrigues,Porto Alegre,Esporte,Tênis de Corrida,3,399.90,concluído
+16,2025-08-15,Maria Oliveira Ferreira,São Paulo,Esporte,Tênis de Corrida,1,399.90,concluído
+629,2025-03-27,Otávio Ferreira Souza,Recife,Livros,Romance Nacional,1,49.90,concluído
+1828,2025-02-04,Otávio Rodrigues Gomes,Curitiba,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1490,2025-06-07,João Rodrigues Costa,Brasília,Livros,Livro de Python,1,89.90,concluído
+29,2025-10-13,Iara Ferreira Costa,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+1708,2025-07-15,Nina Santos Rodrigues,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+276,2025-08-25,Thiago Almeida Silva,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1553,2025-12-31,Felipe Rodrigues Ferreira,Porto Alegre,Casa e Cozinha,Cafeteira,2,279.90,Concluído
+1707,2025-04-15,Elisa Gomes Costa,Brasília,Eletrônicos,Caixa de Som,2,349.90,Pendente
+923,2025-05-16,Bruno Gomes Ferreira,Salvador,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1897,2025-06-09,Karina Ferreira Almeida,Belo Horizonte,Beleza,Kit Skincare,1,159.90,Concluído
+93,2025-12-31,Sofia Souza Almeida,Campinas,Casa e Cozinha,Air Fryer,1,429.90,pendente
+1064,2025-10-31,Elisa Souza Ferreira,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1605,2025-06-25,João Souza Souza,Recife,Esporte,Tênis de Corrida,1,399.90,Pendente
+1759,2025-09-08,Elisa Almeida Souza,Porto Alegre,Esporte,Bicicleta Urbana,2,1499.90,concluído
+482,2025-03-17,Elisa Costa Costa,Recife,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+223,2025-03-20,Vera Rodrigues Oliveira,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1947,2025-10-12,Karina Rodrigues Santos,Campinas,Esporte,Halteres 10kg,3,249.90,concluído
+850,2025-05-22,Heitor Ferreira Souza,Salvador,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+400,2025-12-31,Carla Almeida Almeida,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1105,2025-11-08,Iara Souza Pereira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1239,2025-04-04,Lucas Pereira Almeida,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+580,2025-06-08,Felipe Gomes Almeida,São Paulo,Eletrônicos,Caixa de Som,1,349.90,Pendente
+1710,2025-12-31,Diego Silva Costa,Curitiba,Esporte,Tênis de Corrida,2,399.90,pendente
+1222,2025-10-28,Paula Ferreira Santos,Recife,Beleza,Perfume 100ml,1,319.90,concluído
+1747,2025-07-15,Otávio Santos Rodrigues,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+81,2025-12-23,Iara Santos Oliveira,Campinas,Livros,Livro de Dados,1,109.90,pendente
+1848,2025-03-28,Gabi Costa Rodrigues,São Paulo,Beleza,Kit Skincare,3,159.90,Cancelado
+653,2025-08-27,Nina Rodrigues Santos,Fortaleza,Livros,Livro de Python,3,89.90,concluído
+551,2025-12-14,Bruno Pereira Gomes,Porto Alegre,Beleza,Kit Skincare,2,159.90,concluído
+435,2025-12-31,Maria Oliveira Souza,Brasília,Esporte,Tênis de Corrida,2,399.90,concluído
+1519,2025-03-25,Maria Pereira Souza,Fortaleza,Eletrônicos,Smartwatch,1,499.90,concluído
+1905,2025-12-31,Maria Pereira Souza,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1113,2025-12-10,Lucas Almeida Pereira,Fortaleza,Livros,Romance Nacional,3,49.90,concluído
+1894,2025-05-18,Elisa Almeida Souza,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+1036,2025-02-05,Vera Pereira Gomes,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,cancelado
+1305,2025-09-08,João Rodrigues Oliveira,São Paulo,Beleza,Kit Skincare,3,159.90,Concluído
+897,2025-06-16,Heitor Silva Santos,Porto Alegre,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1520,2025-10-30,Thiago Gomes Ferreira,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+214,2025-09-02,Paula Ferreira Santos,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1341,2025-06-15,Sofia Pereira Almeida,Rio de Janeiro,Beleza,Perfume 100ml,3,319.90,CONCLUÍDO
+1958,2025-08-29,Lucas Pereira Almeida,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+348,2025-10-26,Lucas Rodrigues Almeida,Belo Horizonte,Beleza,Perfume 100ml,3,319.90,concluído
+30,2025-01-13,Maria Almeida Souza,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+262,2025-10-29,Iara Silva Santos,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,concluído
+877,2025-07-09,Heitor Pereira Costa,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+1452,2025-09-17,Iara Ferreira Pereira,Fortaleza,Livros,Livro de Dados,3,109.90,concluído
+13,2025-06-19,Paula Santos Ferreira,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+1025,2025-09-30,Otávio Silva Gomes,Rio de Janeiro,Livros,Romance Nacional,1,49.90,pendente
+937,2025-04-24,Otávio Silva Gomes,Campinas,Beleza,Secador de Cabelo,2,229.90,concluído
+640,2025-08-26,Nina Silva Rodrigues,Fortaleza,Livros,Romance Nacional,3,49.90,concluído
+598,2025-02-04,Sofia Almeida Souza,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+305,2025-12-02,Heitor Costa Souza,Campinas,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1473,2025-05-31,Bruno Souza Ferreira,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1152,2025-03-02,Gabi Santos Ferreira,Rio de Janeiro,Esporte,Halteres 10kg,1,249.90,cancelado
+1523,2025-11-06,Nina Almeida Ferreira,Campinas,Esporte,Tênis de Corrida,1,399.90,Cancelado
+1654,2025-10-20,Diego Almeida Gomes,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+388,2025-02-28,Carla Almeida Santos,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+260,2025-07-27,Gabi Silva Gomes,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+617,2025-12-31,Nina Silva Souza,Salvador,Casa e Cozinha,Liquidificador,1,189.90,concluído
+331,2025-04-02,Felipe Costa Gomes,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+232,2025-06-05,Carla Souza Oliveira,Campinas,Esporte,Tapete de Yoga,1,119.90,concluído
+819,2025-06-06,Lucas Rodrigues Pereira,Rio de Janeiro,Livros,Romance Nacional,1,49.90,pendente
+1178,2025-09-18,Elisa Ferreira Rodrigues,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+823,2025-11-22,Maria Rodrigues Pereira,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+1035,2025-08-15,Carla Almeida Silva,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,concluído
+116,2025-04-07,Ana Almeida Pereira,Fortaleza,Livros,Livro de Dados,3,109.90,CONCLUÍDO
+72,2025-12-13,Felipe Costa Rodrigues,São Paulo,Esporte,Bicicleta Urbana,2,1499.90,concluído
+713,2025-03-08,Vera Almeida Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+1788,2025-02-03,Heitor Oliveira Ferreira,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,Cancelado
+716,2025-04-12,Otávio Silva Oliveira,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+358,2025-01-04,Gabi Costa Silva,Salvador,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1726,2025-12-31,Diego Rodrigues Santos,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,concluído
+1078,2025-03-10,Maria Almeida Souza,Recife,Beleza,Kit Skincare,2,159.90,concluído
+1369,2025-12-31,Iara Silva Santos,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+1853,2025-07-29,Gabi Gomes Pereira,Recife,Beleza,Kit Skincare,2,159.90,Cancelado
+1668,2025-10-05,Gabi Almeida Gomes,Fortaleza,Esporte,Halteres 10kg,2,249.90,concluído
+1815,2025-03-18,Iara Ferreira Costa,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,cancelado
+1866,2025-06-15,Paula Souza Ferreira,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+846,2025-03-23,Carla Almeida Silva,São Paulo,Livros,Livro de Python,3,89.90,Cancelado
+1524,2025-09-19,Carla Santos Santos,Recife,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1141,2025-03-05,Diego Almeida Souza,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+690,2025-12-31,Diego Santos Rodrigues,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+180,2025-09-23,Ana Silva Ferreira,Porto Alegre,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+921,2025-10-04,Bruno Silva Pereira,Porto Alegre,Livros,Livro de Dados,1,109.90,cancelado
+1619,2025-03-28,Carla Ferreira Ferreira,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+654,2025-05-12,Vera Rodrigues Oliveira,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1374,2025-02-20,Sofia Almeida Gomes,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1497,2025-09-14,Sofia Pereira Rodrigues,São Paulo,Beleza,Secador de Cabelo,2,229.90,concluído
+60,2025-07-03,Diego Almeida Gomes,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+666,2025-06-01,Diego Souza Ferreira,Recife,Livros,Livro de Dados,1,109.90,concluído
+689,2025-08-06,Iara Almeida Ferreira,Fortaleza,Esporte,Tênis de Corrida,2,399.90,concluído
+1820,2025-02-28,Maria Oliveira Ferreira,Belo Horizonte,Esporte,Halteres 10kg,3,249.90,concluído
+20,2025-08-10,João Gomes Rodrigues,Fortaleza,Esporte,Halteres 10kg,2,249.90,concluído
+1873,2025-01-03,Iara Souza Pereira,Rio de Janeiro,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+883,2025-04-22,Iara Ferreira Costa,Curitiba,Beleza,Secador de Cabelo,1,229.90,cancelado
+815,2025-12-23,Karina Rodrigues Almeida,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1423,2025-02-06,Carla Ferreira Ferreira,Campinas,Casa e Cozinha,Air Fryer,1,429.90,CONCLUÍDO
+987,2025-08-06,Heitor Gomes Gomes,Porto Alegre,Beleza,Kit Skincare,1,159.90,Cancelado
+652,2025-02-28,Felipe Costa Rodrigues,Fortaleza,Esporte,Tênis de Corrida,1,399.90,Concluído
+1125,2025-07-04,Paula Oliveira Souza,Campinas,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1507,2025-06-19,Sofia Oliveira Santos,Curitiba,Livros,Livro de Dados,1,109.90,Concluído
+777,2025-02-01,João Souza Gomes,Campinas,Esporte,Bicicleta Urbana,2,1499.90,Concluído
+704,2025-09-09,Felipe Gomes Costa,Recife,Livros,Livro de Python,1,89.90,concluído
+1167,2025-05-24,Felipe Gomes Gomes,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+579,2025-10-10,Paula Santos Almeida,Recife,Beleza,Perfume 100ml,3,319.90,concluído
+304,2025-04-04,João Rodrigues Oliveira,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+1568,2025-08-09,Iara Silva Oliveira,Campinas,Beleza,Kit Skincare,2,159.90,CONCLUÍDO
+587,2025-03-28,Heitor Pereira Silva,Salvador,Casa e Cozinha,Air Fryer,1,429.90,concluído
+450,2025-09-29,Vera Rodrigues Oliveira,Brasília,Livros,Livro de Dados,1,109.90,concluído
+863,2025-03-05,Thiago Rodrigues Pereira,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+1245,2025-05-10,Ana Souza Almeida,Curitiba,Livros,Romance Nacional,1,49.90,concluído
+1881,2025-05-18,Ana Costa Costa,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+92,2025-02-07,Elisa Costa Oliveira,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+1493,2025-06-20,Nina Rodrigues Pereira,São Paulo,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+145,2025-05-08,Vera Gomes Souza,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+155,2025-12-31,Bruno Oliveira Rodrigues,Porto Alegre,Beleza,Kit Skincare,2,159.90,concluído
+236,2025-06-01,Diego Almeida Pereira,Fortaleza,Casa e Cozinha,Liquidificador,2,189.90,Concluído
+1655,2025-04-17,Gabi Santos Silva,Brasília,Esporte,Tênis de Corrida,2,399.90,concluído
+1030,2025-12-21,João Almeida Rodrigues,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+454,2025-05-12,Gabi Almeida Silva,São Paulo,Esporte,Tapete de Yoga,1,119.90,CONCLUÍDO
+1166,2025-03-21,Karina Santos Costa,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1508,2025-07-03,Otávio Gomes Costa,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+1291,2025-09-11,Sofia Ferreira Ferreira,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,concluído
+1970,2025-12-31,Bruno Silva Pereira,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1903,2025-05-06,Karina Silva Oliveira,Recife,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1377,2025-03-24,Paula Silva Santos,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+1051,2025-08-20,Otávio Pereira Costa,Fortaleza,Beleza,Perfume 100ml,2,319.90,concluído
+1159,2025-12-15,Nina Santos Pereira,Brasília,Livros,Livro de Python,3,89.90,concluído
+188,2025-11-22,Heitor Oliveira Rodrigues,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1901,2025-12-31,Heitor Pereira Silva,Fortaleza,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1798,2025-07-09,Carla Santos Santos,Recife,Livros,Livro de Python,2,89.90,concluído
+1095,2025-09-10,Vera Souza Oliveira,Brasília,Eletrônicos,Smartwatch,1,499.90,pendente
+124,2025-06-21,Ana Rodrigues Silva,Belo Horizonte,Eletrônicos,Smartwatch,3,499.90,concluído
+270,2025-07-11,João Souza Silva,São Paulo,Beleza,Kit Skincare,1,159.90,pendente
+916,2025-12-31,Paula Costa Pereira,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1315,2025-12-10,Otávio Rodrigues Rodrigues,Rio de Janeiro,Esporte,Bicicleta Urbana,1,1499.90,Concluído
+336,2025-03-28,Elisa Ferreira Rodrigues,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1444,2025-04-05,Elisa Costa Ferreira,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1918,2025-04-21,Vera Almeida Gomes,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+578,2025-04-05,Otávio Ferreira Souza,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+521,2025-07-18,Vera Oliveira Rodrigues,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,concluído
+1155,2025-07-14,João Rodrigues Costa,Fortaleza,Livros,Livro de Dados,1,109.90,concluído
+1394,2025-12-31,Diego Santos Rodrigues,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+39,2025-05-24,Thiago Rodrigues Silva,Campinas,Livros,Livro de Python,2,89.90,concluído
+1102,2025-03-02,Bruno Oliveira Rodrigues,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+854,2025-09-21,Carla Costa Almeida,Salvador,Casa e Cozinha,Liquidificador,1,189.90,pendente
+650,2025-07-20,Maria Costa Almeida,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+1415,2025-05-15,Paula Santos Almeida,Recife,Eletrônicos,Fone Bluetooth,2,199.90,Pendente
+47,2025-04-18,Paula Silva Pereira,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+693,2025-12-08,Otávio Rodrigues Gomes,Recife,Casa e Cozinha,Air Fryer,2,429.90,concluído
+530,2025-03-06,Iara Gomes Gomes,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,concluído
+293,2025-06-19,Gabi Rodrigues Costa,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+512,2025-08-08,Felipe Silva Costa,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1622,2025-12-06,Sofia Almeida Gomes,Campinas,Beleza,Kit Skincare,1,159.90,Concluído
+143,2025-12-02,Felipe Gomes Costa,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1330,2025-05-03,Karina Costa Gomes,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+1869,2025-09-14,Lucas Almeida Pereira,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+63,2025-03-30,Carla Gomes Souza,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+409,2025-08-07,Sofia Rodrigues Almeida,Campinas,Livros,Livro de Python,3,89.90,concluído
+771,2025-03-26,Heitor Santos Costa,Belo Horizonte,Livros,Romance Nacional,2,49.90,concluído
+1388,2025-10-29,Lucas Rodrigues Almeida,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,pendente
+1336,2025-03-21,Lucas Almeida Pereira,Porto Alegre,Livros,Livro de Python,1,89.90,concluído
+353,2025-12-31,Paula Ferreira Almeida,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+28,2025-08-24,Karina Almeida Ferreira,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+227,2025-06-24,Sofia Almeida Gomes,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+945,2025-01-08,Nina Oliveira Santos,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+861,2025-01-15,Sofia Oliveira Santos,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+6,2025-03-29,Thiago Rodrigues Silva,Salvador,Esporte,Tênis de Corrida,2,399.90,concluído
+1297,2025-11-25,Diego Souza Pereira,Salvador,Livros,Romance Nacional,2,49.90,concluído
+775,2025-10-15,Rafael Pereira Gomes,São Paulo,Esporte,Tênis de Corrida,1,399.90,concluído
+1851,2025-12-03,Sofia Rodrigues Gomes,Recife,Esporte,Tapete de Yoga,3,119.90,concluído
+205,2025-12-03,Ana Almeida Gomes,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,pendente
+1198,2025-08-30,Diego Ferreira Oliveira,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1787,2025-11-07,Maria Pereira Santos,Brasília,Livros,Livro de Python,3,89.90,concluído
+471,2025-05-15,Heitor Costa Souza,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+1588,2025-06-15,Gabi Almeida Almeida,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1347,2025-11-09,Iara Santos Ferreira,Curitiba,Esporte,Halteres 10kg,1,249.90,Cancelado
+369,2025-03-18,Diego Rodrigues Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,Concluído
+1270,2025-01-28,Karina Rodrigues Ferreira,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,cancelado
+1489,2025-11-28,Carla Almeida Almeida,Curitiba,Beleza,Perfume 100ml,2,319.90,cancelado
+1091,2025-03-02,Thiago Pereira Ferreira,Recife,Livros,Livro de Python,1,89.90,concluído
+618,2025-09-15,Vera Souza Pereira,São Paulo,Livros,Livro de Python,1,89.90,concluído
+404,2025-04-01,Paula Costa Silva,Campinas,Beleza,Secador de Cabelo,1,229.90,Concluído
+384,2025-08-08,Nina Santos Oliveira,Brasília,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+1276,2025-12-31,Karina Rodrigues Almeida,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,Concluído
+1631,2025-01-19,Diego Ferreira Costa,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+817,2025-04-14,Maria Ferreira Almeida,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1952,2025-04-27,Felipe Souza Oliveira,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1288,2025-07-29,Gabi Gomes Pereira,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+1000,2025-08-12,Felipe Gomes Costa,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,Concluído
+113,2025-08-21,Nina Ferreira Gomes,Salvador,Esporte,Tapete de Yoga,1,119.90,Pendente
+610,2025-11-05,Karina Ferreira Rodrigues,Curitiba,Livros,Romance Nacional,1,49.90,concluído
+1725,2025-05-14,Karina Silva Oliveira,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1968,2025-05-02,Nina Costa Gomes,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+1180,2025-05-31,Nina Oliveira Santos,Belo Horizonte,Livros,Livro de Python,1,89.90,Pendente
+1723,2025-05-14,Gabi Pereira Costa,Campinas,Casa e Cozinha,Liquidificador,2,189.90,Concluído
+1474,2025-10-07,Paula Costa Silva,Recife,Esporte,Tênis de Corrida,1,399.90,pendente
+1579,2025-04-11,Ana Costa Costa,Curitiba,Livros,Livro de Dados,1,109.90,Concluído
+1666,2025-02-05,Diego Almeida Rodrigues,Salvador,Casa e Cozinha,Air Fryer,2,429.90,concluído
+115,2025-03-02,João Almeida Costa,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+1358,2025-04-29,Paula Ferreira Almeida,Campinas,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1713,2025-09-06,Elisa Pereira Santos,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1677,2025-02-22,Diego Oliveira Costa,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+532,2025-11-14,Thiago Almeida Pereira,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,Pendente
+676,2025-07-28,Otávio Pereira Costa,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+243,2025-12-31,Carla Gomes Souza,Recife,Beleza,Kit Skincare,1,159.90,pendente
+966,2025-08-02,Diego Souza Ferreira,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+651,2025-03-25,Lucas Silva Pereira,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1062,2025-08-24,Otávio Gomes Gomes,Rio de Janeiro,Livros,Livro de Dados,2,109.90,CONCLUÍDO
+748,2025-07-23,Karina Silva Gomes,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+974,2025-08-26,Carla Rodrigues Oliveira,São Paulo,Beleza,Perfume 100ml,2,319.90,concluído
+73,2025-12-20,Nina Gomes Oliveira,Recife,Beleza,Perfume 100ml,1,319.90,concluído
+905,2025-07-10,Nina Gomes Souza,Recife,Eletrônicos,Smartwatch,1,499.90,concluído
+1801,2025-12-08,Vera Pereira Santos,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+698,2025-05-24,Iara Silva Silva,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,concluído
+1086,2025-08-02,Lucas Ferreira Oliveira,São Paulo,Livros,Livro de Python,1,89.90,concluído
+1629,2025-02-16,João Silva Almeida,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+564,2025-08-18,Iara Silva Gomes,Belo Horizonte,Livros,Livro de Dados,2,109.90,concluído
+673,2025-01-25,Heitor Ferreira Gomes,Recife,Beleza,Kit Skincare,1,159.90,pendente
+391,2025-12-31,Sofia Souza Ferreira,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+959,2025-09-17,Nina Gomes Rodrigues,Recife,Eletrônicos,Smartwatch,2,499.90,concluído
+1304,2025-04-07,Heitor Oliveira Costa,Campinas,Esporte,Tênis de Corrida,1,399.90,Pendente
+1683,2025-01-27,Carla Pereira Gomes,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,289.90,Concluído
+1440,2025-03-24,Karina Silva Oliveira,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1734,2025-11-10,Ana Gomes Rodrigues,Porto Alegre,Eletrônicos,Caixa de Som,2,349.90,cancelado
+1320,2025-03-12,Sofia Ferreira Oliveira,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,concluído
+543,2025-04-08,Heitor Pereira Santos,Campinas,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+224,2025-03-03,João Almeida Rodrigues,Recife,Casa e Cozinha,Liquidificador,1,189.90,cancelado
+1033,2025-06-25,Gabi Ferreira Ferreira,Fortaleza,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1054,2025-10-28,Carla Almeida Gomes,Salvador,Eletrônicos,Smartwatch,1,499.90,Cancelado
+251,2025-05-31,João Pereira Almeida,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+969,2025-06-09,Elisa Costa Ferreira,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1609,2025-12-27,Gabi Ferreira Almeida,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1244,2025-12-06,Heitor Costa Souza,Fortaleza,Livros,Livro de Python,2,89.90,concluído
+200,2025-12-22,Nina Gomes Rodrigues,Recife,Beleza,Secador de Cabelo,3,229.90,CONCLUÍDO
+1217,2025-03-15,Gabi Almeida Silva,Brasília,Livros,Romance Nacional,2,49.90,concluído
+1079,2025-05-13,João Costa Souza,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1946,2025-07-29,Diego Almeida Rodrigues,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+671,2025-05-09,João Rodrigues Silva,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1819,2025-05-17,Heitor Gomes Almeida,Porto Alegre,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+266,2025-09-12,Carla Souza Gomes,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+1361,2025-11-27,Karina Silva Almeida,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+950,2025-04-15,Nina Rodrigues Santos,Fortaleza,Beleza,Secador de Cabelo,2,229.90,CONCLUÍDO
+1503,2025-11-07,João Rodrigues Costa,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+758,2025-12-31,João Souza Gomes,Porto Alegre,Eletrônicos,Smartwatch,2,499.90,concluído
+1772,2025-10-30,Maria Rodrigues Pereira,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+810,2025-09-23,Karina Ferreira Almeida,Salvador,Livros,Livro de Dados,1,109.90,concluído
+871,2025-08-24,Lucas Rodrigues Almeida,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+1972,2025-07-24,Otávio Ferreira Souza,Porto Alegre,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1130,2025-06-25,Heitor Almeida Ferreira,Rio de Janeiro,Livros,Romance Nacional,1,49.90,Concluído
+882,2025-02-21,Elisa Gomes Costa,Curitiba,Esporte,Tênis de Corrida,2,399.90,concluído
+834,2025-01-14,Nina Oliveira Rodrigues,Campinas,Beleza,Secador de Cabelo,2,229.90,concluído
+212,2025-08-11,Bruno Rodrigues Souza,Salvador,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+1446,2025-07-08,Rafael Ferreira Santos,Salvador,Beleza,Kit Skincare,1,159.90,Pendente
+599,2025-10-09,Sofia Almeida Gomes,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+728,2025-06-08,Lucas Pereira Almeida,Fortaleza,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1784,2025-11-17,Paula Souza Ferreira,Curitiba,Livros,Livro de Python,2,89.90,concluído
+1116,2025-08-18,Nina Gomes Oliveira,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+648,2025-07-16,Carla Souza Gomes,Belo Horizonte,Beleza,Secador de Cabelo,2,229.90,concluído
+1810,2025-09-01,Sofia Ferreira Oliveira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,pendente
+1971,2025-06-15,Karina Santos Ferreira,Curitiba,Eletrônicos,Smartwatch,3,499.90,pendente
+1953,2025-01-02,Heitor Almeida Gomes,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+1803,2025-08-11,Nina Souza Costa,Rio de Janeiro,Livros,Livro de Dados,3,109.90,cancelado
+1646,2025-07-30,Gabi Almeida Gomes,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+37,2025-12-31,Sofia Ferreira Oliveira,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,CONCLUÍDO
+24,2025-08-23,Sofia Souza Almeida,Fortaleza,Livros,Livro de Dados,1,109.90,concluído
+760,2025-08-14,Maria Oliveira Souza,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1379,2025-09-03,João Souza Souza,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1878,2025-06-14,Thiago Costa Pereira,Curitiba,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+609,2025-08-05,Iara Almeida Ferreira,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+396,2025-06-25,Otávio Pereira Souza,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1551,2025-04-25,Gabi Oliveira Pereira,Curitiba,Beleza,Perfume 100ml,1,319.90,Cancelado
+62,2025-05-22,Vera Rodrigues Almeida,São Paulo,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1500,2025-06-16,Bruno Pereira Gomes,Brasília,Esporte,Tênis de Corrida,1,399.90,concluído
+1384,2025-10-27,Vera Oliveira Rodrigues,Porto Alegre,Beleza,Perfume 100ml,1,319.90,Pendente
+1496,2025-08-28,Iara Ferreira Costa,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,cancelado
+588,2025-03-15,Carla Costa Rodrigues,Brasília,Livros,Livro de Python,1,89.90,concluído
+66,2025-12-31,João Rodrigues Costa,Recife,Esporte,Halteres 10kg,1,249.90,concluído
+831,2025-10-01,Vera Pereira Ferreira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+918,2025-08-29,Diego Rodrigues Santos,Fortaleza,Livros,Romance Nacional,3,49.90,concluído
+98,2025-04-23,Otávio Santos Costa,São Paulo,Esporte,Tapete de Yoga,1,119.90,concluído
+1665,2025-08-31,Gabi Oliveira Pereira,Curitiba,Beleza,Perfume 100ml,1,319.90,Concluído
+1821,2025-06-11,Ana Oliveira Silva,São Paulo,Esporte,Tênis de Corrida,1,399.90,concluído
+1664,2025-07-19,Ana Oliveira Almeida,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+886,2025-09-06,Carla Santos Santos,Rio de Janeiro,Esporte,Tapete de Yoga,2,119.90,concluído
+1736,2025-05-11,Heitor Costa Souza,São Paulo,Esporte,Halteres 10kg,1,249.90,Concluído
+1966,2025-05-18,Sofia Costa Gomes,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+769,2025-06-07,Heitor Pereira Costa,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+131,2025-03-20,Thiago Almeida Silva,Salvador,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1043,2025-06-29,Otávio Rodrigues Almeida,Belo Horizonte,Beleza,Secador de Cabelo,2,229.90,concluído
+1531,2025-06-17,João Almeida Costa,Campinas,Beleza,Secador de Cabelo,1,229.90,Concluído
+968,2025-06-26,João Almeida Costa,Fortaleza,Livros,Livro de Dados,2,109.90,concluído
+955,2025-03-13,Maria Ferreira Almeida,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,Concluído
+128,2025-07-30,Bruno Rodrigues Silva,Recife,Eletrônicos,Caixa de Som,1,349.90,Concluído
+445,2025-09-25,Gabi Costa Silva,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,Cancelado
+1465,2025-10-21,Paula Ferreira Costa,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+297,2025-03-09,Iara Gomes Souza,Brasília,Esporte,Tapete de Yoga,1,119.90,concluído
+211,2025-07-04,Lucas Costa Souza,Salvador,Livros,Livro de Python,1,89.90,pendente
+546,2025-03-15,Elisa Gomes Costa,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+472,2025-04-05,Carla Costa Almeida,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,concluído
+70,2025-11-25,Ana Gomes Almeida,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+1701,2025-02-24,Diego Almeida Souza,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+582,2025-10-08,João Rodrigues Gomes,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1205,2025-05-07,Iara Santos Oliveira,Salvador,Eletrônicos,Caixa de Som,1,349.90,Cancelado
+540,2025-06-20,Sofia Souza Pereira,São Paulo,Beleza,Secador de Cabelo,2,229.90,CONCLUÍDO
+577,2025-12-31,Diego Souza Souza,Fortaleza,Casa e Cozinha,Cafeteira,2,279.90,concluído
+958,2025-04-04,Iara Oliveira Santos,Brasília,Livros,Livro de Python,1,89.90,concluído
+1613,2025-12-24,Bruno Gomes Santos,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+480,2025-08-21,Felipe Rodrigues Santos,Recife,Eletrônicos,Fone Bluetooth,1,199.90,Cancelado
+1426,2025-03-09,Elisa Souza Rodrigues,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+574,2025-07-06,Bruno Pereira Gomes,Campinas,Livros,Romance Nacional,1,49.90,concluído
+1137,2025-07-22,Heitor Gomes Almeida,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+663,2025-07-29,João Almeida Almeida,Brasília,Eletrônicos,Smartwatch,1,499.90,concluído
+1186,2025-08-23,João Souza Souza,Rio de Janeiro,Livros,Livro de Dados,2,109.90,concluído
+97,2025-06-03,Ana Santos Souza,Rio de Janeiro,Livros,Romance Nacional,1,49.90,Cancelado
+478,2025-12-25,Carla Santos Ferreira,São Paulo,Beleza,Kit Skincare,1,159.90,cancelado
+1620,2025-05-31,Karina Silva Costa,Recife,Esporte,Halteres 10kg,1,249.90,concluído
+537,2025-01-31,João Rodrigues Oliveira,Fortaleza,Livros,Livro de Dados,1,109.90,concluído
+1755,2025-07-22,Maria Souza Costa,Campinas,Eletrônicos,Smartwatch,1,499.90,Pendente
+1846,2025-08-21,Diego Almeida Souza,Rio de Janeiro,Livros,Livro de Python,2,89.90,pendente
+1357,2025-05-29,Nina Souza Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+744,2025-11-22,Bruno Oliveira Ferreira,Belo Horizonte,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1863,2025-09-30,Elisa Costa Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1032,2025-07-14,Vera Pereira Santos,Salvador,Casa e Cozinha,Liquidificador,1,189.90,concluído
+350,2025-12-31,Sofia Pereira Almeida,Curitiba,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1344,2025-03-16,Diego Santos Rodrigues,Curitiba,Esporte,Tapete de Yoga,2,119.90,concluído
+799,2025-02-17,Paula Santos Gomes,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,concluído
+1506,2025-04-15,Gabi Costa Rodrigues,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,concluído
+363,2025-03-31,Heitor Santos Costa,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,cancelado
+374,2025-06-30,Carla Souza Oliveira,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1791,2025-12-05,Carla Almeida Silva,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+434,2025-03-28,Nina Almeida Gomes,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1822,2025-10-04,Nina Rodrigues Pereira,Curitiba,Esporte,Tênis de Corrida,2,399.90,Pendente
+674,2025-09-08,Paula Souza Costa,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+54,2025-03-26,Elisa Santos Silva,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1393,2025-03-04,Otávio Rodrigues Almeida,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+701,2025-02-20,Felipe Costa Gomes,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,pendente
+333,2025-10-16,Vera Almeida Santos,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,cancelado
+502,2025-07-17,Diego Ferreira Oliveira,Recife,Livros,Livro de Dados,3,109.90,concluído
+1685,2025-03-24,Karina Rodrigues Almeida,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+1392,2025-03-06,Vera Pereira Ferreira,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+1251,2025-11-26,Gabi Pereira Santos,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+127,2025-03-25,Carla Pereira Gomes,Brasília,Livros,Romance Nacional,1,49.90,concluído
+682,2025-11-03,Nina Gomes Almeida,Campinas,Esporte,Tapete de Yoga,1,119.90,CONCLUÍDO
+1856,2025-05-13,Maria Rodrigues Pereira,Curitiba,Casa e Cozinha,Cafeteira,1,279.90,concluído
+303,2025-06-17,Nina Santos Rodrigues,Campinas,Esporte,Tênis de Corrida,1,399.90,pendente
+637,2025-08-25,Lucas Ferreira Oliveira,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+488,2025-12-15,Maria Costa Almeida,Brasília,Beleza,Kit Skincare,2,159.90,concluído
+890,2025-10-26,Otávio Pereira Costa,Belo Horizonte,Livros,Romance Nacional,2,49.90,concluído
+903,2025-12-25,João Pereira Almeida,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+1016,2025-06-22,Ana Santos Souza,Belo Horizonte,Beleza,Kit Skincare,1,159.90,Cancelado
+740,2025-03-03,Sofia Almeida Souza,Belo Horizonte,Casa e Cozinha,Liquidificador,1,189.90,Cancelado
+1932,2025-10-27,Rafael Costa Oliveira,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,concluído
+646,2025-06-12,Bruno Santos Gomes,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+633,2025-02-08,Bruno Santos Silva,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1303,2025-07-24,Iara Santos Oliveira,Curitiba,Livros,Livro de Python,1,89.90,concluído
+55,2025-11-30,Iara Gomes Rodrigues,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1219,2025-06-08,Nina Oliveira Santos,Curitiba,Beleza,Kit Skincare,2,159.90,cancelado
+1150,2025-10-11,Gabi Pereira Costa,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+489,2025-07-17,Diego Almeida Souza,Porto Alegre,Esporte,Tapete de Yoga,2,119.90,cancelado
+1238,2025-07-12,Heitor Almeida Santos,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+498,2025-10-23,Diego Souza Souza,Salvador,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+27,2025-02-21,Elisa Almeida Santos,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,CONCLUÍDO
+957,2025-10-21,Rafael Costa Oliveira,Rio de Janeiro,Eletrônicos,Teclado Mecânico,3,289.90,CONCLUÍDO
+1514,2025-07-05,Elisa Souza Ferreira,Fortaleza,Livros,Romance Nacional,3,49.90,concluído
+694,2025-12-31,Thiago Rodrigues Silva,Recife,Beleza,Perfume 100ml,1,319.90,concluído
+456,2025-05-26,Carla Costa Souza,Brasília,Esporte,Halteres 10kg,1,249.90,concluído
+1487,2025-06-12,Iara Santos Oliveira,Salvador,Beleza,Perfume 100ml,2,319.90,concluído
+1375,2025-09-21,Ana Santos Souza,Fortaleza,Esporte,Halteres 10kg,1,249.90,Concluído
+825,2025-02-27,Felipe Pereira Pereira,Rio de Janeiro,Livros,Livro de Python,1,89.90,concluído
+1413,2025-04-20,Carla Rodrigues Oliveira,São Paulo,Livros,Livro de Python,2,89.90,concluído
+933,2025-12-31,Nina Silva Rodrigues,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1693,2025-04-17,Otávio Rodrigues Almeida,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+634,2025-05-10,Nina Pereira Almeida,Salvador,Eletrônicos,Teclado Mecânico,2,289.90,pendente
+1757,2025-08-09,Nina Silva Souza,Porto Alegre,Esporte,Tênis de Corrida,1,399.90,cancelado
+1108,2025-12-31,Gabi Gomes Souza,Fortaleza,Livros,Livro de Python,1,89.90,concluído
+283,2025-12-02,Carla Santos Ferreira,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+1146,2025-09-25,Nina Pereira Costa,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+280,2025-08-12,Diego Rodrigues Costa,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+1300,2025-05-23,Felipe Gomes Gomes,Porto Alegre,Beleza,Secador de Cabelo,2,229.90,concluído
+752,2025-10-27,Felipe Ferreira Rodrigues,Recife,Livros,Romance Nacional,2,49.90,concluído
+481,2025-12-31,Karina Rodrigues Costa,Porto Alegre,Livros,Livro de Python,1,89.90,concluído
+1255,2025-09-03,João Silva Silva,São Paulo,Casa e Cozinha,Air Fryer,2,429.90,CONCLUÍDO
+1145,2025-01-10,Rafael Oliveira Silva,Curitiba,Casa e Cozinha,Air Fryer,1,429.90,concluído
+947,2025-11-21,Vera Rodrigues Oliveira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+497,2025-05-08,Iara Silva Santos,Curitiba,Esporte,Tapete de Yoga,1,119.90,Concluído
+638,2025-12-31,Vera Silva Gomes,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+278,2025-07-21,Thiago Pereira Ferreira,São Paulo,Casa e Cozinha,Cafeteira,3,279.90,concluído
+1457,2025-09-30,Sofia Ferreira Ferreira,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1547,2025-12-31,João Pereira Almeida,Curitiba,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1504,2025-08-15,Karina Costa Pereira,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+431,2025-05-29,João Gomes Rodrigues,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+936,2025-12-31,Diego Rodrigues Santos,Porto Alegre,Livros,Livro de Python,1,89.90,concluído
+1241,2025-06-28,Vera Oliveira Rodrigues,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,concluído
+26,2025-10-18,Maria Costa Santos,Fortaleza,Beleza,Kit Skincare,2,159.90,concluído
+802,2025-07-09,Iara Santos Ferreira,Belo Horizonte,Beleza,Perfume 100ml,2,319.90,concluído
+709,2025-04-08,Nina Ferreira Ferreira,Curitiba,Beleza,Kit Skincare,1,159.90,cancelado
+985,2025-04-12,Maria Pereira Ferreira,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+1080,2025-12-31,Sofia Almeida Gomes,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1425,2025-05-19,Nina Pereira Pereira,Campinas,Casa e Cozinha,Cafeteira,1,279.90,concluído
+745,2025-09-14,Carla Souza Oliveira,Recife,Casa e Cozinha,Cafeteira,1,279.90,concluído
+94,2025-10-18,Diego Ferreira Costa,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1582,2025-08-03,Elisa Souza Oliveira,Recife,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+455,2025-08-23,Iara Silva Gomes,Fortaleza,Beleza,Secador de Cabelo,2,229.90,concluído
+1265,2025-01-17,João Santos Gomes,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+171,2025-12-07,Diego Ferreira Rodrigues,Rio de Janeiro,Livros,Romance Nacional,3,49.90,concluído
+394,2025-06-21,Nina Gomes Oliveira,Brasília,Esporte,Tênis de Corrida,2,399.90,concluído
+1099,2025-12-31,Carla Costa Rodrigues,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+665,2025-04-19,Otávio Gomes Gomes,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+967,2025-08-22,Sofia Almeida Santos,Brasília,Eletrônicos,Smartwatch,3,499.90,concluído
+186,2025-12-31,Ana Costa Gomes,Curitiba,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+52,2025-09-21,Otávio Oliveira Costa,Rio de Janeiro,Livros,Livro de Dados,2,109.90,concluído
+1482,2025-11-09,Vera Souza Pereira,Rio de Janeiro,Eletrônicos,Smartwatch,1,499.90,concluído
+1286,2025-09-26,Sofia Ferreira Ferreira,Porto Alegre,Beleza,Kit Skincare,1,159.90,Concluído
+309,2025-12-31,João Almeida Rodrigues,Brasília,Beleza,Perfume 100ml,1,319.90,pendente
+269,2025-07-19,Vera Rodrigues Costa,São Paulo,Eletrônicos,Smartwatch,1,499.90,concluído
+600,2025-07-31,Gabi Costa Rodrigues,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1657,2025-12-31,Otávio Rodrigues Almeida,Brasília,Esporte,Halteres 10kg,1,249.90,concluído
+710,2025-02-06,Rafael Costa Oliveira,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1960,2025-08-20,Paula Santos Silva,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1650,2025-09-06,Thiago Almeida Silva,Fortaleza,Eletrônicos,Smartwatch,3,499.90,Concluído
+593,2025-07-24,Lucas Oliveira Gomes,Fortaleza,Livros,Livro de Python,1,89.90,concluído
+1581,2025-08-02,Paula Santos Silva,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1934,2025-02-18,Heitor Gomes Gomes,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,concluído
+879,2025-07-01,Nina Costa Gomes,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+14,2025-10-07,Carla Almeida Silva,Salvador,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1769,2025-02-24,Gabi Souza Santos,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+1888,2025-08-22,João Almeida Almeida,Salvador,Esporte,Bicicleta Urbana,2,1499.90,concluído
+924,2025-12-31,Nina Rodrigues Santos,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+379,2025-06-01,Paula Santos Silva,Salvador,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1311,2025-01-04,Lucas Santos Rodrigues,Belo Horizonte,Livros,Romance Nacional,1,49.90,concluído
+1479,2025-11-13,João Souza Gomes,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+956,2025-05-28,Maria Pereira Santos,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1389,2025-05-01,Heitor Oliveira Gomes,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+1450,2025-08-03,Paula Silva Pereira,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,CONCLUÍDO
+1485,2025-10-10,Paula Pereira Pereira,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+872,2025-09-12,Bruno Silva Costa,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,Cancelado
+288,2025-07-04,João Pereira Almeida,Brasília,Beleza,Perfume 100ml,1,319.90,concluído
+994,2025-01-28,Elisa Almeida Souza,Brasília,Esporte,Tênis de Corrida,1,399.90,pendente
+389,2025-04-03,Carla Ferreira Ferreira,Porto Alegre,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+732,2025-03-26,Elisa Gomes Costa,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,concluído
+141,2025-06-01,Gabi Pereira Santos,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+829,2025-01-13,Maria Rodrigues Pereira,Belo Horizonte,Livros,Livro de Python,2,89.90,concluído
+1610,2025-09-16,Gabi Oliveira Silva,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1342,2025-12-30,Karina Rodrigues Costa,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+848,2025-09-30,Thiago Pereira Ferreira,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,Concluído
+1254,2025-07-24,Nina Santos Oliveira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+436,2025-03-24,Ana Costa Costa,Curitiba,Eletrônicos,Caixa de Som,1,349.90,concluído
+1206,2025-01-29,Felipe Souza Oliveira,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,CONCLUÍDO
+1827,2025-12-31,Gabi Almeida Gomes,Brasília,Esporte,Halteres 10kg,1,249.90,pendente
+325,2025-07-28,Felipe Almeida Silva,Salvador,Livros,Livro de Dados,3,109.90,concluído
+909,2025-02-25,Diego Oliveira Ferreira,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1470,2025-07-20,Sofia Rodrigues Gomes,Fortaleza,Esporte,Halteres 10kg,1,249.90,cancelado
+1637,2025-05-15,Karina Oliveira Ferreira,Porto Alegre,Livros,Romance Nacional,2,49.90,Concluído
+853,2025-10-18,Vera Rodrigues Almeida,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,concluído
+1349,2025-04-23,Elisa Santos Silva,Porto Alegre,Livros,Romance Nacional,1,49.90,Pendente
+1632,2025-10-26,Felipe Gomes Almeida,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,Pendente
+120,2025-11-21,Maria Costa Rodrigues,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+534,2025-06-15,Karina Silva Gomes,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+873,2025-12-31,Felipe Silva Costa,Fortaleza,Esporte,Halteres 10kg,1,249.90,Cancelado
+1077,2025-06-27,Elisa Almeida Santos,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1973,2025-01-22,João Silva Silva,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+1860,2025-09-05,Vera Oliveira Rodrigues,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+860,2025-05-05,Bruno Santos Gomes,Salvador,Eletrônicos,Smartwatch,1,499.90,Pendente
+1573,2025-06-26,Thiago Almeida Pereira,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+1471,2025-04-23,Sofia Costa Oliveira,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+849,2025-03-15,Heitor Oliveira Rodrigues,Brasília,Beleza,Kit Skincare,1,159.90,concluído
+731,2025-02-25,Sofia Ferreira Oliveira,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1441,2025-04-23,Rafael Ferreira Santos,Campinas,Esporte,Tapete de Yoga,1,119.90,Concluído
+364,2025-11-11,Paula Ferreira Silva,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+611,2025-10-18,Rafael Almeida Ferreira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1837,2025-07-27,Otávio Oliveira Costa,Brasília,Esporte,Tênis de Corrida,1,399.90,concluído
+1516,2025-05-23,Sofia Almeida Gomes,Rio de Janeiro,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1010,2025-09-15,Heitor Almeida Ferreira,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,cancelado
+1215,2025-05-09,Thiago Silva Oliveira,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,concluído
+204,2025-01-17,Elisa Silva Costa,Belo Horizonte,Esporte,Bicicleta Urbana,2,1499.90,CONCLUÍDO
+378,2025-02-21,Vera Silva Gomes,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+330,2025-01-22,Heitor Oliveira Rodrigues,São Paulo,Livros,Livro de Python,2,89.90,CONCLUÍDO
+1056,2025-05-07,Iara Silva Oliveira,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+1273,2025-08-30,Rafael Souza Santos,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+507,2025-10-09,Carla Gomes Santos,Recife,Livros,Livro de Dados,2,109.90,concluído
+233,2025-03-08,Felipe Gomes Almeida,Brasília,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+1721,2025-05-18,Paula Silva Santos,Salvador,Livros,Livro de Dados,3,109.90,concluído
+1204,2025-12-31,Felipe Silva Costa,Salvador,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+1818,2025-07-27,João Souza Silva,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+172,2025-06-11,Paula Souza Rodrigues,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1724,2025-11-25,Felipe Oliveira Almeida,Recife,Esporte,Bicicleta Urbana,3,1499.90,cancelado
+413,2025-12-31,Maria Rodrigues Pereira,Curitiba,Beleza,Secador de Cabelo,1,229.90,pendente
+525,2025-05-15,Ana Gomes Rodrigues,Recife,Esporte,Halteres 10kg,2,249.90,concluído
+1247,2025-05-04,Bruno Santos Oliveira,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1021,2025-12-06,Vera Pereira Santos,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1156,2025-07-11,Nina Oliveira Santos,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+349,2025-03-14,Lucas Rodrigues Almeida,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+31,2025-02-12,Nina Oliveira Santos,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+360,2025-12-25,Ana Silva Ferreira,Belo Horizonte,Esporte,Halteres 10kg,2,249.90,cancelado
+1766,2025-07-24,Vera Gomes Souza,Porto Alegre,Beleza,Kit Skincare,2,159.90,Concluído
+199,2025-05-30,Diego Ferreira Oliveira,Curitiba,Livros,Livro de Python,1,89.90,concluído
+1348,2025-01-19,Lucas Pereira Gomes,Belo Horizonte,Eletrônicos,Fone Bluetooth,2,199.90,cancelado
+535,2025-09-26,Karina Costa Gomes,Recife,Eletrônicos,Caixa de Som,3,349.90,concluído
+165,2025-03-01,Felipe Rodrigues Rodrigues,Recife,Esporte,Halteres 10kg,2,249.90,concluído
+351,2025-02-09,Iara Rodrigues Santos,São Paulo,Esporte,Tapete de Yoga,1,119.90,concluído
+150,2025-03-25,Lucas Rodrigues Almeida,Campinas,Livros,Livro de Python,1,89.90,cancelado
+1082,2025-12-31,Otávio Souza Almeida,Porto Alegre,Livros,Romance Nacional,3,49.90,concluído
+695,2025-06-02,Karina Almeida Ferreira,São Paulo,Beleza,Secador de Cabelo,1,229.90,cancelado
+89,2025-09-19,Nina Silva Rodrigues,Recife,Beleza,Kit Skincare,1,159.90,concluído
+699,2025-03-21,Maria Oliveira Ferreira,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1727,2025-07-22,Nina Gomes Oliveira,Curitiba,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+641,2025-09-09,Otávio Pereira Souza,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+194,2025-07-05,Elisa Santos Silva,Brasília,Livros,Livro de Python,1,89.90,concluído
+398,2025-03-11,Elisa Santos Oliveira,Recife,Livros,Livro de Dados,2,109.90,concluído
+181,2025-08-21,Carla Almeida Santos,Campinas,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1763,2025-07-08,Thiago Rodrigues Silva,Fortaleza,Casa e Cozinha,Liquidificador,2,189.90,concluído
+920,2025-02-08,Gabi Ferreira Ferreira,São Paulo,Esporte,Halteres 10kg,2,249.90,concluído
+365,2025-03-20,Nina Santos Pereira,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1063,2025-09-16,Vera Rodrigues Oliveira,Brasília,Livros,Livro de Python,1,89.90,concluído
+743,2025-11-29,Nina Costa Gomes,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,pendente
+1439,2025-05-16,Maria Rodrigues Pereira,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+798,2025-01-01,Thiago Souza Gomes,Recife,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1871,2025-12-03,Nina Ferreira Ferreira,Salvador,Casa e Cozinha,Cafeteira,3,279.90,Concluído
+477,2025-10-18,Lucas Ferreira Oliveira,Campinas,Livros,Livro de Dados,1,109.90,concluído
+1961,2025-11-19,Carla Almeida Gomes,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+1266,2025-09-22,Paula Ferreira Almeida,Belo Horizonte,Beleza,Kit Skincare,2,159.90,concluído
+1472,2025-06-30,Carla Gomes Silva,Recife,Eletrônicos,Fone Bluetooth,3,199.90,Pendente
+730,2025-05-29,Heitor Souza Oliveira,Porto Alegre,Eletrônicos,Smartwatch,3,499.90,CONCLUÍDO
+1949,2025-01-28,Karina Costa Gomes,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1212,2025-06-25,Thiago Almeida Pereira,Fortaleza,Esporte,Tapete de Yoga,2,119.90,concluído
+1537,2025-11-22,Vera Costa Santos,Belo Horizonte,Esporte,Bicicleta Urbana,1,1499.90,Cancelado
+1210,2025-04-26,Maria Almeida Souza,Fortaleza,Beleza,Kit Skincare,2,159.90,concluído
+780,2025-10-22,Ana Oliveira Silva,Brasília,Livros,Romance Nacional,2,49.90,concluído
+1674,2025-07-12,Ana Almeida Pereira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+4,2025-06-10,Felipe Costa Rodrigues,Salvador,Livros,Livro de Dados,1,109.90,CONCLUÍDO
+125,2025-10-05,Nina Pereira Costa,Salvador,Beleza,Secador de Cabelo,2,229.90,concluído
+1694,2025-09-14,Heitor Ferreira Gomes,Recife,Eletrônicos,Teclado Mecânico,2,289.90,Concluído
+79,2025-02-17,Rafael Souza Santos,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+1829,2025-05-25,Lucas Souza Gomes,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1317,2025-12-03,Paula Souza Costa,Salvador,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+1382,2025-05-29,Vera Santos Ferreira,São Paulo,Livros,Livro de Python,1,89.90,concluído
+880,2025-05-25,Heitor Costa Rodrigues,Recife,Esporte,Bicicleta Urbana,2,1499.90,cancelado
+1328,2025-10-02,Paula Ferreira Pereira,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+1849,2025-09-10,Vera Almeida Santos,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+1433,2025-10-28,Nina Santos Pereira,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1549,2025-05-21,Bruno Rodrigues Souza,Recife,Livros,Livro de Dados,1,109.90,pendente
+209,2025-10-20,Gabi Costa Souza,Brasília,Beleza,Kit Skincare,1,159.90,concluído
+437,2025-12-31,Elisa Gomes Costa,São Paulo,Eletrônicos,Smartwatch,1,499.90,concluído
+166,2025-07-08,Felipe Gomes Gomes,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1661,2025-12-31,Vera Gomes Souza,Curitiba,Livros,Livro de Dados,1,109.90,concluído
+1008,2025-11-12,Bruno Silva Costa,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1468,2025-07-19,Heitor Oliveira Costa,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+1578,2025-10-31,Nina Pereira Costa,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+265,2025-08-20,Nina Santos Oliveira,Salvador,Esporte,Halteres 10kg,2,249.90,concluído
+1307,2025-03-17,Diego Rodrigues Oliveira,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+102,2025-06-09,Heitor Costa Santos,Belo Horizonte,Eletrônicos,Fone Bluetooth,2,199.90,CONCLUÍDO
+1817,2025-10-05,João Rodrigues Oliveira,Brasília,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+492,2025-12-31,Nina Oliveira Ferreira,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+1733,2025-07-01,Ana Santos Costa,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,Cancelado
+904,2025-06-16,Ana Almeida Pereira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,Cancelado
+820,2025-01-19,Otávio Gomes Costa,Recife,Eletrônicos,Smartwatch,1,499.90,concluído
+440,2025-06-07,Rafael Ferreira Santos,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+15,2025-05-23,Thiago Silva Oliveira,Curitiba,Beleza,Perfume 100ml,1,319.90,cancelado
+1898,2025-03-30,Heitor Ferreira Rodrigues,Porto Alegre,Livros,Livro de Python,1,89.90,CONCLUÍDO
+559,2025-09-19,Nina Ferreira Gomes,Fortaleza,Livros,Livro de Python,2,89.90,concluído
+1695,2025-06-09,Karina Silva Almeida,Salvador,Esporte,Halteres 10kg,1,249.90,concluído
+1022,2025-10-16,Iara Pereira Rodrigues,Recife,Esporte,Tênis de Corrida,2,399.90,Concluído
+575,2025-07-14,Diego Ferreira Costa,Fortaleza,Livros,Livro de Dados,1,109.90,Concluído
+776,2025-10-01,Sofia Costa Gomes,Brasília,Livros,Romance Nacional,2,49.90,concluído
+1924,2025-05-02,Otávio Silva Gomes,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+119,2025-12-19,Bruno Silva Pereira,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,Cancelado
+1071,2025-10-09,Diego Souza Pereira,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+1722,2025-11-30,Nina Oliveira Costa,Curitiba,Casa e Cozinha,Jogo de Panelas,2,599.90,CONCLUÍDO
+1400,2025-10-07,Iara Silva Ferreira,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+219,2025-07-01,Paula Santos Santos,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1782,2025-09-02,Karina Silva Oliveira,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+1055,2025-09-09,Vera Silva Gomes,São Paulo,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+337,2025-12-04,Ana Gomes Pereira,Salvador,Livros,Livro de Python,2,89.90,Cancelado
+1893,2025-12-31,Paula Santos Santos,Campinas,Casa e Cozinha,Liquidificador,1,189.90,concluído
+840,2025-01-07,Iara Ferreira Costa,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+656,2025-09-09,Karina Santos Silva,Campinas,Esporte,Tênis de Corrida,1,399.90,CONCLUÍDO
+726,2025-12-28,Vera Pereira Gomes,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,Concluído
+17,2025-03-02,Heitor Ferreira Gomes,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+1889,2025-08-11,Paula Ferreira Almeida,Porto Alegre,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+560,2025-09-20,Bruno Gomes Santos,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+549,2025-12-31,Diego Almeida Pereira,São Paulo,Eletrônicos,Caixa de Som,1,349.90,concluído
+1331,2025-11-30,Iara Oliveira Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,Cancelado
+78,2025-07-16,Thiago Gomes Almeida,Brasília,Esporte,Halteres 10kg,1,249.90,Cancelado
+1157,2025-02-05,Karina Costa Gomes,Rio de Janeiro,Livros,Livro de Python,2,89.90,concluído
+946,2025-07-03,Diego Ferreira Costa,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+734,2025-08-19,Carla Costa Souza,Rio de Janeiro,Eletrônicos,Caixa de Som,2,349.90,concluído
+1309,2025-06-29,Paula Santos Silva,Rio de Janeiro,Casa e Cozinha,Liquidificador,3,189.90,concluído
+1001,2025-12-31,Gabi Gomes Pereira,Campinas,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+796,2025-02-25,Lucas Rodrigues Almeida,Fortaleza,Livros,Livro de Python,1,89.90,concluído
+228,2025-10-20,Gabi Costa Souza,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,concluído
+1838,2025-06-04,Lucas Almeida Pereira,Belo Horizonte,Casa e Cozinha,Liquidificador,2,189.90,concluído
+680,2025-06-30,Maria Ferreira Pereira,Fortaleza,Beleza,Perfume 100ml,1,319.90,concluído
+759,2025-03-06,Ana Costa Gomes,Belo Horizonte,Casa e Cozinha,Air Fryer,1,429.90,concluído
+5,2025-03-11,Lucas Pereira Gomes,Campinas,Livros,Romance Nacional,3,49.90,cancelado
+684,2025-07-26,Otávio Pereira Souza,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+405,2025-12-19,João Gomes Rodrigues,São Paulo,Esporte,Tapete de Yoga,1,119.90,cancelado
+1943,2025-09-24,Heitor Almeida Silva,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+804,2025-12-31,Thiago Almeida Silva,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+235,2025-12-31,Gabi Gomes Pereira,Salvador,Eletrônicos,Smartwatch,2,499.90,concluído
+738,2025-07-29,Nina Oliveira Santos,Brasília,Livros,Livro de Dados,1,109.90,concluído
+668,2025-12-31,Bruno Ferreira Souza,Belo Horizonte,Livros,Livro de Dados,3,109.90,CONCLUÍDO
+1335,2025-04-09,Gabi Santos Silva,Curitiba,Casa e Cozinha,Cafeteira,2,279.90,concluído
+272,2025-11-09,Diego Rodrigues Oliveira,São Paulo,Esporte,Tênis de Corrida,1,399.90,CONCLUÍDO
+1478,2025-08-20,Heitor Silva Pereira,São Paulo,Casa e Cozinha,Air Fryer,2,429.90,CONCLUÍDO
+1824,2025-10-08,Diego Ferreira Rodrigues,Recife,Livros,Livro de Dados,1,109.90,concluído
+1593,2025-05-23,Thiago Costa Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+986,2025-05-07,Elisa Oliveira Souza,Salvador,Casa e Cozinha,Air Fryer,3,429.90,concluído
+1449,2025-04-12,Karina Ferreira Almeida,Rio de Janeiro,Livros,Livro de Python,3,89.90,concluído
+1083,2025-05-05,Carla Santos Ferreira,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+624,2025-02-08,Carla Souza Santos,Brasília,Livros,Romance Nacional,1,49.90,Concluído
+1191,2025-09-03,Elisa Costa Ferreira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+811,2025-02-13,Ana Silva Ferreira,Salvador,Eletrônicos,Caixa de Som,1,349.90,concluído
+486,2025-01-05,Maria Pereira Souza,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1979,2025-06-06,Lucas Oliveira Ferreira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+643,2025-05-01,Sofia Costa Gomes,Porto Alegre,Esporte,Halteres 10kg,2,249.90,concluído
+604,2025-12-31,Nina Silva Souza,Brasília,Beleza,Kit Skincare,3,159.90,concluído
+418,2025-01-04,Lucas Oliveira Santos,Brasília,Beleza,Perfume 100ml,1,319.90,cancelado
+1660,2025-07-04,Lucas Rodrigues Gomes,Porto Alegre,Esporte,Tênis de Corrida,3,399.90,CONCLUÍDO
+1111,2025-08-21,Karina Costa Santos,Campinas,Casa e Cozinha,Cafeteira,1,279.90,concluído
+868,2025-12-14,Maria Almeida Santos,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,concluído
+1214,2025-06-25,Elisa Souza Oliveira,Brasília,Beleza,Kit Skincare,3,159.90,concluído
+468,2025-05-07,Carla Almeida Almeida,Curitiba,Eletrônicos,Caixa de Som,1,349.90,concluído
+1781,2025-11-02,Heitor Ferreira Rodrigues,São Paulo,Livros,Livro de Dados,3,109.90,concluído
+1867,2025-01-17,Paula Santos Silva,Salvador,Beleza,Perfume 100ml,1,319.90,cancelado
+561,2025-06-08,Rafael Almeida Ferreira,Recife,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1012,2025-05-11,Nina Gomes Almeida,Salvador,Livros,Romance Nacional,1,49.90,concluído
+1692,2025-12-29,Karina Santos Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1081,2025-12-31,Heitor Costa Souza,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+800,2025-11-11,Nina Pereira Almeida,Recife,Esporte,Halteres 10kg,2,249.90,concluído
+202,2025-12-31,Vera Almeida Santos,Brasília,Livros,Livro de Python,1,89.90,Concluído
+627,2025-03-19,Diego Almeida Rodrigues,São Paulo,Esporte,Halteres 10kg,1,249.90,Cancelado
+1295,2025-08-21,Heitor Ferreira Rodrigues,São Paulo,Eletrônicos,Caixa de Som,1,349.90,concluído
+1505,2025-07-29,Karina Ferreira Almeida,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+542,2025-02-25,Ana Ferreira Costa,Porto Alegre,Casa e Cozinha,Liquidificador,2,189.90,concluído
+783,2025-02-02,Diego Almeida Gomes,Porto Alegre,Casa e Cozinha,Liquidificador,3,189.90,concluído
+1046,2025-08-20,Carla Almeida Costa,Brasília,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1658,2025-06-17,Heitor Costa Santos,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,Concluído
+1635,2025-07-04,Paula Costa Silva,Curitiba,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+1671,2025-05-14,Paula Santos Almeida,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1756,2025-05-20,Otávio Gomes Gomes,Rio de Janeiro,Beleza,Kit Skincare,2,159.90,concluído
+1211,2025-01-11,Gabi Santos Rodrigues,Curitiba,Esporte,Tapete de Yoga,1,119.90,cancelado
+750,2025-10-02,Vera Souza Oliveira,Salvador,Livros,Livro de Python,1,89.90,concluído
+217,2025-03-21,Diego Rodrigues Santos,Curitiba,Eletrônicos,Smartwatch,1,499.90,Concluído
+207,2025-09-07,Bruno Pereira Gomes,Fortaleza,Livros,Romance Nacional,1,49.90,concluído
+514,2025-11-10,Bruno Gomes Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+1591,2025-07-05,Iara Rodrigues Santos,Porto Alegre,Beleza,Perfume 100ml,3,319.90,concluído
+108,2025-08-27,Elisa Oliveira Rodrigues,Curitiba,Beleza,Kit Skincare,1,159.90,pendente
+912,2025-07-11,Sofia Rodrigues Pereira,Rio de Janeiro,Beleza,Secador de Cabelo,2,229.90,cancelado
+1625,2025-03-08,Otávio Ferreira Souza,Fortaleza,Eletrônicos,Smartwatch,1,499.90,concluído
+382,2025-10-03,Otávio Rodrigues Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,pendente
+1586,2025-12-31,Karina Oliveira Ferreira,Recife,Livros,Livro de Dados,1,109.90,concluído
+1675,2025-12-02,Bruno Gomes Ferreira,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+729,2025-11-26,Ana Costa Gomes,Porto Alegre,Livros,Romance Nacional,2,49.90,CONCLUÍDO
+370,2025-09-16,Iara Ferreira Costa,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+647,2025-11-09,Heitor Silva Santos,Campinas,Livros,Romance Nacional,1,49.90,concluído
+10,2025-12-06,Rafael Costa Oliveira,Campinas,Casa e Cozinha,Liquidificador,1,189.90,concluído
+891,2025-01-07,Vera Oliveira Souza,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,cancelado
+428,2025-11-12,Heitor Souza Souza,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+1272,2025-09-08,Elisa Santos Oliveira,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+739,2025-07-07,Ana Oliveira Almeida,Recife,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1864,2025-08-24,Bruno Gomes Santos,Rio de Janeiro,Beleza,Kit Skincare,3,159.90,concluído
+285,2025-01-29,Ana Costa Rodrigues,Belo Horizonte,Beleza,Secador de Cabelo,2,229.90,concluído
+508,2025-12-31,Elisa Costa Ferreira,Curitiba,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1682,2025-07-18,Heitor Oliveira Costa,Recife,Casa e Cozinha,Liquidificador,1,189.90,pendente
+526,2025-11-24,Sofia Almeida Santos,Belo Horizonte,Esporte,Tapete de Yoga,2,119.90,concluído
+246,2025-05-05,Elisa Ferreira Rodrigues,Rio de Janeiro,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1802,2025-04-14,Ana Rodrigues Souza,Rio de Janeiro,Esporte,Tênis de Corrida,2,399.90,concluído
+44,2025-07-17,Heitor Ferreira Rodrigues,Recife,Esporte,Tênis de Corrida,2,399.90,concluído
+995,2025-08-03,Thiago Costa Ferreira,Curitiba,Livros,Romance Nacional,2,49.90,concluído
+1209,2025-12-16,Karina Rodrigues Santos,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+1122,2025-12-16,Paula Santos Silva,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,concluído
+96,2025-07-20,Carla Gomes Silva,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,concluído
+426,2025-04-16,Bruno Gomes Ferreira,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+257,2025-12-31,Bruno Souza Santos,Porto Alegre,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+939,2025-10-08,João Silva Silva,Curitiba,Casa e Cozinha,Air Fryer,2,429.90,concluído
+8,2025-07-29,Lucas Oliveira Santos,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1248,2025-03-04,Elisa Gomes Costa,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1993,2025-09-17,Ana Rodrigues Souza,Campinas,Beleza,Secador de Cabelo,2,229.90,concluído
+983,2025-07-04,Nina Gomes Oliveira,Brasília,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1825,2025-01-02,Sofia Ferreira Ferreira,Porto Alegre,Livros,Livro de Python,1,89.90,Cancelado
+1750,2025-08-14,Nina Santos Pereira,Fortaleza,Eletrônicos,Caixa de Som,3,349.90,concluído
+433,2025-05-17,Heitor Ferreira Rodrigues,Campinas,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1177,2025-10-14,Elisa Almeida Santos,Campinas,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1329,2025-10-28,Sofia Pereira Rodrigues,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+917,2025-08-17,Iara Silva Oliveira,Recife,Eletrônicos,Caixa de Som,1,349.90,pendente
+908,2025-02-05,Iara Silva Silva,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+1602,2025-01-23,Thiago Almeida Pereira,Fortaleza,Esporte,Tapete de Yoga,2,119.90,concluído
+1194,2025-06-24,Elisa Gomes Gomes,Campinas,Esporte,Tapete de Yoga,1,119.90,concluído
+790,2025-04-15,Carla Gomes Souza,Salvador,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1447,2025-10-07,Vera Rodrigues Costa,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+675,2025-06-21,Karina Costa Gomes,Rio de Janeiro,Esporte,Halteres 10kg,1,249.90,concluído
+1371,2025-04-11,Nina Santos Rodrigues,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+1316,2025-09-23,Gabi Pereira Costa,Salvador,Beleza,Secador de Cabelo,2,229.90,concluído
+192,2025-10-01,Felipe Silva Costa,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+1058,2025-06-09,João Santos Gomes,Rio de Janeiro,Livros,Romance Nacional,1,49.90,Cancelado
+1816,2025-03-23,Vera Santos Ferreira,Recife,Beleza,Secador de Cabelo,2,229.90,Concluído
+851,2025-01-01,Vera Pereira Ferreira,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+1100,2025-12-31,Otávio Rodrigues Almeida,Recife,Livros,Romance Nacional,1,49.90,cancelado
+1013,2025-09-17,Gabi Souza Ferreira,Fortaleza,Casa e Cozinha,Jogo de Panelas,2,599.90,pendente
+1645,2025-06-01,Karina Ferreira Rodrigues,Rio de Janeiro,Livros,Livro de Python,1,89.90,concluído
+1009,2025-12-31,Karina Silva Oliveira,Campinas,Livros,Livro de Dados,1,109.90,Pendente
+1997,2025-04-04,Nina Oliveira Rodrigues,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+161,2025-09-11,Bruno Oliveira Rodrigues,Brasília,Eletrônicos,Smartwatch,1,499.90,concluído
+373,2025-03-15,Karina Ferreira Rodrigues,Belo Horizonte,Livros,Romance Nacional,1,49.90,Cancelado
+35,2025-04-02,Lucas Souza Souza,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+672,2025-02-12,Rafael Costa Oliveira,Recife,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1162,2025-10-03,Heitor Almeida Silva,Recife,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+215,2025-02-18,Heitor Costa Souza,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1117,2025-07-30,Otávio Rodrigues Almeida,Campinas,Eletrônicos,Caixa de Som,1,349.90,concluído
+310,2025-06-07,Heitor Almeida Silva,Campinas,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1138,2025-12-24,Felipe Oliveira Santos,Campinas,Beleza,Secador de Cabelo,3,229.90,concluído
+1275,2025-12-31,Carla Almeida Santos,Curitiba,Livros,Livro de Dados,1,109.90,concluído
+566,2025-08-28,Diego Almeida Rodrigues,Salvador,Livros,Livro de Python,1,89.90,concluído
+688,2025-08-24,Nina Gomes Oliveira,Brasília,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1951,2025-08-24,Otávio Santos Souza,Recife,Casa e Cozinha,Liquidificador,2,189.90,concluído
+1338,2025-10-11,Nina Oliveira Rodrigues,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+126,2025-12-31,Bruno Souza Gomes,Fortaleza,Livros,Romance Nacional,1,49.90,Pendente
+1280,2025-04-04,João Costa Souza,Fortaleza,Eletrônicos,Caixa de Som,3,349.90,CONCLUÍDO
+446,2025-01-24,Heitor Oliveira Rodrigues,Brasília,Esporte,Tênis de Corrida,1,399.90,concluído
+494,2025-03-15,Ana Gomes Rodrigues,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+736,2025-07-26,Nina Pereira Almeida,Recife,Livros,Romance Nacional,1,49.90,cancelado
+1870,2025-03-15,Heitor Gomes Almeida,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+594,2025-10-22,Gabi Silva Gomes,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+328,2025-04-18,Otávio Souza Ferreira,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+705,2025-09-23,Vera Rodrigues Costa,Salvador,Esporte,Halteres 10kg,1,249.90,concluído
+341,2025-08-30,Iara Pereira Rodrigues,Recife,Eletrônicos,Caixa de Som,2,349.90,concluído
+789,2025-06-26,João Almeida Rodrigues,Belo Horizonte,Casa e Cozinha,Liquidificador,1,189.90,concluído
+290,2025-08-05,Gabi Santos Rodrigues,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+76,2025-04-02,Carla Pereira Gomes,Belo Horizonte,Esporte,Halteres 10kg,2,249.90,pendente
+1431,2025-01-10,Vera Oliveira Souza,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+940,2025-12-31,Ana Costa Gomes,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+130,2025-02-19,Ana Rodrigues Oliveira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+460,2025-04-28,Thiago Gomes Ferreira,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+1887,2025-02-24,Lucas Ferreira Oliveira,Brasília,Esporte,Tapete de Yoga,2,119.90,concluído
+1854,2025-06-16,Paula Ferreira Santos,Brasília,Livros,Livro de Python,1,89.90,concluído
+121,2025-12-18,Nina Oliveira Costa,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,Cancelado
+602,2025-04-29,Heitor Pereira Silva,Recife,Livros,Livro de Dados,1,109.90,concluído
+61,2025-11-28,Gabi Gomes Souza,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+1624,2025-12-31,Lucas Rodrigues Almeida,Curitiba,Eletrônicos,Smartwatch,1,499.90,concluído
+38,2025-12-31,Carla Ferreira Ferreira,Brasília,Livros,Romance Nacional,1,49.90,concluído
+1480,2025-03-02,Karina Silva Gomes,Porto Alegre,Beleza,Perfume 100ml,2,319.90,concluído
+721,2025-07-17,Bruno Santos Oliveira,Recife,Eletrônicos,Smartwatch,3,499.90,concluído
+153,2025-12-31,Paula Santos Silva,Curitiba,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1575,2025-10-03,Bruno Oliveira Ferreira,Curitiba,Eletrônicos,Smartwatch,1,499.90,concluído
+247,2025-09-15,Paula Costa Pereira,Recife,Beleza,Kit Skincare,1,159.90,concluído
+216,2025-07-04,Thiago Ferreira Rodrigues,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+935,2025-10-06,Karina Almeida Ferreira,Salvador,Casa e Cozinha,Liquidificador,2,189.90,concluído
+899,2025-07-31,Bruno Pereira Gomes,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+317,2025-10-10,Carla Almeida Almeida,Rio de Janeiro,Beleza,Secador de Cabelo,2,229.90,CONCLUÍDO
+814,2025-01-26,Iara Rodrigues Santos,Belo Horizonte,Eletrônicos,Smartwatch,2,499.90,concluído
+1187,2025-06-20,Karina Silva Gomes,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,Concluído
+1223,2025-07-02,Diego Ferreira Oliveira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1921,2025-06-01,Lucas Rodrigues Pereira,Curitiba,Eletrônicos,Smartwatch,2,499.90,cancelado
+411,2025-12-31,Paula Oliveira Souza,Campinas,Livros,Livro de Dados,1,109.90,CONCLUÍDO
+1839,2025-08-26,Thiago Silva Santos,Campinas,Beleza,Perfume 100ml,2,319.90,concluído
+723,2025-05-01,Gabi Gomes Pereira,Salvador,Esporte,Tênis de Corrida,3,399.90,concluído
+1563,2025-08-12,Felipe Silva Costa,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,CONCLUÍDO
+301,2025-04-14,João Almeida Almeida,Fortaleza,Eletrônicos,Smartwatch,3,499.90,Pendente
+314,2025-06-06,Nina Ferreira Ferreira,Rio de Janeiro,Esporte,Halteres 10kg,2,249.90,concluído
+1020,2025-12-16,Ana Santos Souza,Curitiba,Casa e Cozinha,Cafeteira,2,279.90,Concluído
+368,2025-12-31,Maria Souza Costa,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1990,2025-04-14,Elisa Ferreira Rodrigues,Rio de Janeiro,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1202,2025-12-13,Gabi Oliveira Silva,Salvador,Eletrônicos,Caixa de Som,1,349.90,CONCLUÍDO
+1042,2025-07-02,Felipe Costa Gomes,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+712,2025-09-01,Diego Almeida Pereira,Brasília,Beleza,Secador de Cabelo,2,229.90,concluído
+1989,2025-12-31,Vera Almeida Santos,São Paulo,Casa e Cozinha,Air Fryer,2,429.90,pendente
+681,2025-11-18,Rafael Ferreira Oliveira,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+347,2025-04-20,Maria Oliveira Ferreira,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1069,2025-05-13,Vera Santos Oliveira,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+1739,2025-10-18,Ana Almeida Pereira,Recife,Eletrônicos,Smartwatch,2,499.90,cancelado
+1259,2025-07-13,Felipe Rodrigues Ferreira,Campinas,Casa e Cozinha,Liquidificador,3,189.90,concluído
+706,2025-09-30,Sofia Rodrigues Almeida,Recife,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1991,2025-04-21,Elisa Souza Rodrigues,Campinas,Livros,Romance Nacional,1,49.90,Concluído
+1566,2025-09-19,Felipe Almeida Gomes,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,Concluído
+1195,2025-05-13,Felipe Pereira Pereira,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1274,2025-04-16,Karina Costa Oliveira,São Paulo,Esporte,Tênis de Corrida,1,399.90,concluído
+528,2025-03-27,Thiago Gomes Ferreira,Salvador,Esporte,Halteres 10kg,2,249.90,concluído
+1569,2025-07-15,Iara Gomes Rodrigues,Curitiba,Beleza,Perfume 100ml,1,319.90,pendente
+1333,2025-10-05,Nina Almeida Ferreira,Recife,Esporte,Tênis de Corrida,2,399.90,concluído
+659,2025-06-26,Karina Santos Costa,Recife,Esporte,Halteres 10kg,2,249.90,concluído
+162,2025-02-19,Sofia Almeida Souza,Curitiba,Esporte,Halteres 10kg,3,249.90,pendente
+267,2025-11-14,Paula Ferreira Costa,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+1518,2025-03-19,Otávio Rodrigues Almeida,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+474,2025-12-10,Paula Santos Ferreira,Campinas,Casa e Cozinha,Cafeteira,1,279.90,cancelado
+67,2025-01-18,Otávio Rodrigues Rodrigues,Campinas,Beleza,Secador de Cabelo,3,229.90,concluído
+1807,2025-05-03,Paula Ferreira Almeida,Campinas,Eletrônicos,Caixa de Som,2,349.90,concluído
+1070,2025-11-09,Carla Almeida Santos,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1521,2025-01-04,Karina Silva Gomes,Brasília,Beleza,Kit Skincare,1,159.90,Cancelado
+1131,2025-07-29,Nina Santos Santos,Brasília,Casa e Cozinha,Liquidificador,2,189.90,concluído
+74,2025-12-06,Rafael Ferreira Santos,Belo Horizonte,Beleza,Kit Skincare,2,159.90,concluído
+1922,2025-09-07,João Souza Gomes,Fortaleza,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1057,2025-10-22,Bruno Silva Pereira,Fortaleza,Eletrônicos,Caixa de Som,2,349.90,concluído
+631,2025-12-24,Heitor Santos Ferreira,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+1351,2025-10-01,Ana Costa Costa,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+934,2025-11-19,Carla Souza Gomes,Salvador,Beleza,Perfume 100ml,1,319.90,pendente
+274,2025-09-14,Thiago Rodrigues Pereira,Salvador,Eletrônicos,Caixa de Som,1,349.90,concluído
+111,2025-12-03,Carla Almeida Almeida,Fortaleza,Livros,Livro de Dados,3,109.90,concluído
+1028,2025-12-20,Vera Santos Oliveira,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+1483,2025-12-31,Lucas Oliveira Ferreira,Curitiba,Livros,Romance Nacional,2,49.90,concluído
+1402,2025-06-27,Heitor Pereira Silva,Recife,Livros,Livro de Dados,1,109.90,concluído
+175,2025-12-31,Otávio Santos Rodrigues,Porto Alegre,Esporte,Halteres 10kg,2,249.90,Cancelado
+1184,2025-12-19,Sofia Souza Almeida,Porto Alegre,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1728,2025-06-26,Carla Almeida Santos,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+842,2025-07-15,Sofia Santos Almeida,Rio de Janeiro,Casa e Cozinha,Liquidificador,2,189.90,cancelado
+1,2025-02-20,Heitor Costa Costa,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+630,2025-06-15,Ana Costa Rodrigues,Salvador,Casa e Cozinha,Cafeteira,1,279.90,concluído
+41,2025-06-06,Lucas Santos Rodrigues,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+1262,2025-07-07,Sofia Almeida Gomes,Campinas,Esporte,Tênis de Corrida,1,399.90,Concluído
+1607,2025-04-17,Gabi Pereira Costa,Brasília,Beleza,Perfume 100ml,2,319.90,concluído
+40,2025-06-10,Otávio Pereira Pereira,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1855,2025-03-10,Iara Almeida Ferreira,Brasília,Livros,Romance Nacional,1,49.90,concluído
+339,2025-03-05,Paula Costa Pereira,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,Cancelado
+1776,2025-02-12,Maria Oliveira Ferreira,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1843,2025-12-29,Nina Ferreira Gomes,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+1299,2025-05-19,Thiago Ferreira Rodrigues,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1760,2025-07-19,Gabi Costa Santos,Belo Horizonte,Esporte,Halteres 10kg,2,249.90,concluído
+586,2025-05-23,Heitor Pereira Oliveira,Porto Alegre,Esporte,Halteres 10kg,1,249.90,cancelado
+683,2025-01-24,Ana Costa Rodrigues,Curitiba,Beleza,Secador de Cabelo,2,229.90,Cancelado
+366,2025-06-26,Iara Gomes Rodrigues,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,Concluído
+717,2025-09-12,Lucas Costa Souza,Recife,Eletrônicos,Fone Bluetooth,1,199.90,Concluído
+2000,2025-06-28,Karina Santos Oliveira,Salvador,Beleza,Kit Skincare,2,159.90,concluído
+1892,2025-03-12,Otávio Costa Souza,Brasília,Beleza,Kit Skincare,1,159.90,concluído
+696,2025-09-18,Otávio Pereira Pereira,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+376,2025-02-10,Carla Santos Santos,Salvador,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+864,2025-09-19,Maria Rodrigues Pereira,Brasília,Beleza,Perfume 100ml,1,319.90,concluído
+1103,2025-07-26,Otávio Santos Rodrigues,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1250,2025-12-31,Sofia Oliveira Santos,Rio de Janeiro,Beleza,Perfume 100ml,2,319.90,concluído
+1143,2025-12-31,Paula Ferreira Pereira,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,Concluído
+182,2025-12-31,Otávio Costa Gomes,Campinas,Eletrônicos,Caixa de Som,1,349.90,concluído
+483,2025-12-31,Thiago Costa Ferreira,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+3,2025-05-07,Paula Pereira Pereira,Recife,Esporte,Tênis de Corrida,1,399.90,concluído
+1455,2025-01-30,Elisa Gomes Gomes,Salvador,Livros,Livro de Dados,2,109.90,concluído
+156,2025-05-31,Bruno Santos Silva,Salvador,Beleza,Secador de Cabelo,1,229.90,Concluído
+1765,2025-08-16,Iara Silva Ferreira,Recife,Esporte,Halteres 10kg,1,249.90,cancelado
+991,2025-06-16,Heitor Almeida Gomes,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+1181,2025-12-31,João Souza Silva,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+813,2025-01-05,Vera Oliveira Rodrigues,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+95,2025-04-07,Gabi Pereira Santos,Rio de Janeiro,Livros,Livro de Dados,3,109.90,concluído
+1948,2025-01-25,Ana Rodrigues Silva,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+1608,2025-04-08,Felipe Oliveira Santos,Belo Horizonte,Eletrônicos,Smartwatch,2,499.90,concluído
+1647,2025-04-14,Ana Almeida Gomes,Porto Alegre,Beleza,Kit Skincare,2,159.90,concluído
+554,2025-04-16,Rafael Ferreira Santos,Salvador,Livros,Romance Nacional,1,49.90,concluído
+1585,2025-06-04,Bruno Almeida Costa,Campinas,Casa e Cozinha,Liquidificador,3,189.90,concluído
+1984,2025-03-12,Nina Silva Souza,Rio de Janeiro,Casa e Cozinha,Air Fryer,2,429.90,cancelado
+1226,2025-07-12,Gabi Ferreira Costa,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,concluído
+816,2025-02-08,Elisa Gomes Costa,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+929,2025-12-31,Sofia Souza Pereira,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+931,2025-04-28,Elisa Silva Costa,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+104,2025-12-31,Lucas Souza Souza,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1429,2025-12-31,Nina Souza Santos,Curitiba,Livros,Livro de Python,1,89.90,pendente
+1779,2025-03-09,Lucas Silva Pereira,Fortaleza,Livros,Livro de Dados,2,109.90,concluído
+1509,2025-11-07,Elisa Ferreira Rodrigues,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+608,2025-10-19,Heitor Oliveira Gomes,São Paulo,Livros,Livro de Dados,1,109.90,cancelado
+1560,2025-12-10,Iara Rodrigues Santos,Brasília,Esporte,Halteres 10kg,1,249.90,concluído
+613,2025-02-07,Thiago Almeida Pereira,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+1823,2025-01-05,Diego Almeida Pereira,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,pendente
+1595,2025-09-27,Heitor Souza Oliveira,Curitiba,Livros,Romance Nacional,3,49.90,concluído
+169,2025-07-31,Otávio Costa Souza,Recife,Esporte,Halteres 10kg,1,249.90,Concluído
+824,2025-07-05,Vera Silva Gomes,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+626,2025-09-25,Iara Silva Silva,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+250,2025-09-27,Nina Gomes Almeida,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+294,2025-05-13,Ana Rodrigues Ferreira,Campinas,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1491,2025-12-31,Karina Rodrigues Costa,Recife,Casa e Cozinha,Air Fryer,3,429.90,concluído
+870,2025-04-29,Paula Ferreira Silva,Brasília,Esporte,Tapete de Yoga,3,119.90,concluído
+441,2025-11-01,Karina Silva Almeida,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,concluído
+965,2025-07-30,Gabi Santos Ferreira,Brasília,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+1366,2025-07-02,João Souza Souza,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1118,2025-11-23,Iara Souza Pereira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+406,2025-11-30,Elisa Souza Rodrigues,Rio de Janeiro,Esporte,Halteres 10kg,1,249.90,concluído
+1199,2025-06-15,Carla Costa Almeida,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1174,2025-03-30,Otávio Souza Almeida,Belo Horizonte,Casa e Cozinha,Air Fryer,2,429.90,Concluído
+1706,2025-07-21,Vera Costa Oliveira,Curitiba,Livros,Livro de Python,1,89.90,concluído
+242,2025-12-31,Vera Almeida Santos,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+316,2025-07-25,Paula Silva Pereira,Recife,Eletrônicos,Fone Bluetooth,2,199.90,pendente
+122,2025-07-24,Ana Costa Costa,Curitiba,Beleza,Secador de Cabelo,2,229.90,concluído
+1686,2025-05-18,Diego Souza Pereira,Rio de Janeiro,Casa e Cozinha,Cafeteira,2,279.90,cancelado
+1172,2025-06-09,Paula Ferreira Santos,Campinas,Eletrônicos,Caixa de Som,1,349.90,cancelado
+32,2025-12-01,Vera Pereira Santos,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+1397,2025-08-11,Paula Santos Almeida,Campinas,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+1322,2025-12-31,Carla Santos Ferreira,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+1236,2025-12-31,Gabi Pereira Costa,Rio de Janeiro,Beleza,Kit Skincare,2,159.90,concluído
+443,2025-04-22,Nina Pereira Pereira,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1246,2025-05-26,João Rodrigues Silva,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+416,2025-03-15,Nina Pereira Pereira,Fortaleza,Livros,Romance Nacional,3,49.90,concluído
+1321,2025-08-30,Maria Oliveira Ferreira,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+59,2025-12-02,Karina Silva Silva,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+1785,2025-03-05,Vera Oliveira Rodrigues,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+993,2025-07-04,Otávio Souza Almeida,Belo Horizonte,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+322,2025-09-13,Elisa Costa Ferreira,Curitiba,Eletrônicos,Caixa de Som,1,349.90,concluído
+1768,2025-09-23,Iara Santos Ferreira,Brasília,Beleza,Secador de Cabelo,1,229.90,cancelado
+68,2025-09-21,Bruno Oliveira Rodrigues,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+1387,2025-12-30,Heitor Oliveira Gomes,Fortaleza,Casa e Cozinha,Liquidificador,2,189.90,concluído
+951,2025-06-09,Karina Ferreira Almeida,Recife,Casa e Cozinha,Liquidificador,1,189.90,concluído
+972,2025-06-22,Gabi Costa Souza,Brasília,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1406,2025-08-27,Diego Oliveira Costa,Campinas,Eletrônicos,Caixa de Som,1,349.90,concluído
+1253,2025-02-22,Lucas Oliveira Costa,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+167,2025-07-01,Maria Costa Rodrigues,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+249,2025-10-19,Sofia Souza Pereira,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+84,2025-12-31,Sofia Oliveira Almeida,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+307,2025-12-02,Rafael Ferreira Santos,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1041,2025-02-11,Carla Santos Ferreira,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,Concluído
+581,2025-06-23,Sofia Pereira Almeida,Fortaleza,Esporte,Tênis de Corrida,1,399.90,cancelado
+430,2025-12-31,Thiago Ferreira Rodrigues,Brasília,Livros,Livro de Python,1,89.90,concluído
+410,2025-03-11,Maria Ferreira Santos,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+1096,2025-06-03,Otávio Pereira Pereira,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+423,2025-11-03,Maria Ferreira Pereira,Fortaleza,Esporte,Tênis de Corrida,3,399.90,concluído
+1805,2025-03-13,Paula Gomes Almeida,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+1140,2025-11-06,Nina Pereira Almeida,Porto Alegre,Beleza,Perfume 100ml,2,319.90,pendente
+1532,2025-09-25,Sofia Rodrigues Pereira,Fortaleza,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+715,2025-05-13,Diego Souza Ferreira,Curitiba,Eletrônicos,Caixa de Som,2,349.90,concluído
+101,2025-04-03,Nina Souza Santos,Curitiba,Esporte,Halteres 10kg,1,249.90,concluído
+1268,2025-06-23,Bruno Ferreira Santos,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+157,2025-09-17,Vera Almeida Gomes,Belo Horizonte,Beleza,Kit Skincare,2,159.90,pendente
+1306,2025-08-04,Thiago Souza Gomes,Fortaleza,Beleza,Perfume 100ml,2,319.90,Concluído
+1356,2025-08-19,Thiago Souza Gomes,Brasília,Casa e Cozinha,Jogo de Panelas,2,599.90,Concluído
+1651,2025-02-05,Nina Pereira Costa,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1649,2025-09-15,Elisa Souza Oliveira,Brasília,Esporte,Halteres 10kg,2,249.90,cancelado
+902,2025-11-11,Gabi Oliveira Silva,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1778,2025-02-10,Nina Costa Gomes,Recife,Livros,Livro de Dados,1,109.90,concluído
+1476,2025-01-13,Iara Santos Oliveira,Recife,Livros,Livro de Python,3,89.90,concluído
+1716,2025-07-15,Ana Rodrigues Oliveira,Salvador,Esporte,Tapete de Yoga,3,119.90,concluído
+1412,2025-06-08,Nina Oliveira Santos,São Paulo,Eletrônicos,Smartwatch,1,499.90,pendente
+1427,2025-10-24,Lucas Oliveira Gomes,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+152,2025-09-08,Diego Ferreira Costa,Campinas,Casa e Cozinha,Jogo de Panelas,2,599.90,CONCLUÍDO
+844,2025-08-01,Otávio Pereira Souza,Brasília,Eletrônicos,Fone Bluetooth,2,199.90,CONCLUÍDO
+110,2025-08-01,Nina Pereira Costa,São Paulo,Livros,Livro de Dados,2,109.90,concluído
+264,2025-12-31,Ana Rodrigues Souza,Belo Horizonte,Casa e Cozinha,Air Fryer,2,429.90,concluído
+884,2025-12-31,Sofia Almeida Santos,Fortaleza,Casa e Cozinha,Cafeteira,2,279.90,Concluído
+821,2025-11-21,Maria Rodrigues Pereira,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1587,2025-01-24,Heitor Rodrigues Gomes,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1126,2025-04-22,Iara Souza Pereira,Salvador,Beleza,Perfume 100ml,2,319.90,concluído
+975,2025-12-10,Heitor Souza Santos,Recife,Livros,Livro de Dados,1,109.90,Concluído
+53,2025-04-04,Sofia Oliveira Santos,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+1959,2025-12-31,Bruno Silva Souza,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,Concluído
+742,2025-02-23,Otávio Oliveira Costa,Curitiba,Livros,Livro de Python,1,89.90,CONCLUÍDO
+1139,2025-09-21,Carla Almeida Santos,Salvador,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1770,2025-08-27,Ana Ferreira Costa,Rio de Janeiro,Livros,Romance Nacional,1,49.90,Concluído
+1510,2025-10-18,Karina Silva Oliveira,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1456,2025-09-17,Diego Ferreira Rodrigues,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1561,2025-05-20,Diego Ferreira Rodrigues,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+1544,2025-01-15,Carla Gomes Santos,Brasília,Livros,Livro de Dados,1,109.90,cancelado
+1190,2025-10-17,Nina Santos Santos,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+990,2025-10-05,Nina Rodrigues Santos,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+889,2025-03-05,Felipe Gomes Gomes,Campinas,Casa e Cozinha,Air Fryer,1,429.90,concluído
+46,2025-12-31,João Gomes Rodrigues,Recife,Beleza,Kit Skincare,2,159.90,pendente
+464,2025-11-27,Felipe Ferreira Rodrigues,Recife,Esporte,Tênis de Corrida,1,399.90,concluído
+1129,2025-05-10,Nina Silva Souza,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1201,2025-07-01,Karina Rodrigues Almeida,Brasília,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1945,2025-07-03,Nina Pereira Almeida,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1089,2025-01-26,Iara Silva Santos,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+678,2025-01-05,Ana Almeida Gomes,Campinas,Livros,Livro de Dados,1,109.90,concluído
+529,2025-12-26,Heitor Costa Rodrigues,Campinas,Beleza,Secador de Cabelo,1,229.90,concluído
+1207,2025-01-07,Iara Rodrigues Silva,Campinas,Livros,Romance Nacional,1,49.90,concluído
+763,2025-08-31,Diego Almeida Rodrigues,Belo Horizonte,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1797,2025-08-21,Diego Ferreira Rodrigues,Salvador,Esporte,Halteres 10kg,1,249.90,concluído
+1511,2025-12-29,Paula Ferreira Costa,Fortaleza,Esporte,Bicicleta Urbana,3,1499.90,Cancelado
+164,2025-04-16,Nina Silva Souza,Recife,Esporte,Halteres 10kg,1,249.90,concluído
+234,2025-05-17,Felipe Costa Gomes,Salvador,Esporte,Halteres 10kg,3,249.90,concluído
+1752,2025-12-31,Carla Ferreira Ferreira,Porto Alegre,Beleza,Kit Skincare,1,159.90,cancelado
+1106,2025-08-24,Bruno Silva Souza,São Paulo,Eletrônicos,Fone Bluetooth,3,199.90,concluído
+960,2025-06-12,Carla Costa Almeida,Fortaleza,Eletrônicos,Smartwatch,1,499.90,concluído
+1283,2025-06-22,Iara Rodrigues Santos,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1049,2025-12-28,Lucas Souza Santos,Fortaleza,Livros,Romance Nacional,1,49.90,concluído
+989,2025-03-05,Iara Gomes Souza,Recife,Eletrônicos,Fone Bluetooth,2,199.90,CONCLUÍDO
+544,2025-04-08,Maria Costa Almeida,Curitiba,Esporte,Halteres 10kg,2,249.90,concluído
+77,2025-05-20,Thiago Rodrigues Pereira,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+335,2025-10-18,Lucas Oliveira Ferreira,São Paulo,Livros,Livro de Dados,2,109.90,concluído
+1580,2025-06-20,Vera Rodrigues Costa,Rio de Janeiro,Livros,Romance Nacional,3,49.90,concluído
+1189,2025-12-31,Sofia Almeida Gomes,Rio de Janeiro,Livros,Livro de Dados,2,109.90,concluído
+432,2025-07-07,Sofia Pereira Rodrigues,Campinas,Esporte,Bicicleta Urbana,1,1499.90,Pendente
+1386,2025-07-07,Lucas Costa Souza,Fortaleza,Eletrônicos,Smartwatch,2,499.90,Concluído
+875,2025-01-24,Ana Gomes Rodrigues,Brasília,Livros,Livro de Python,1,89.90,Cancelado
+1396,2025-07-28,Vera Almeida Gomes,Recife,Esporte,Halteres 10kg,1,249.90,cancelado
+856,2025-09-06,Ana Rodrigues Oliveira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+1956,2025-07-29,Paula Ferreira Silva,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+857,2025-11-13,Sofia Rodrigues Gomes,Fortaleza,Livros,Livro de Python,1,89.90,CONCLUÍDO
+399,2025-08-07,Heitor Oliveira Ferreira,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+1676,2025-02-16,Paula Santos Ferreira,Salvador,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1667,2025-02-28,Rafael Almeida Ferreira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+1923,2025-05-07,Heitor Almeida Silva,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,concluído
+91,2025-06-26,Elisa Gomes Rodrigues,Belo Horizonte,Esporte,Halteres 10kg,2,249.90,concluído
+1879,2025-12-01,Diego Oliveira Costa,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1368,2025-12-31,Maria Costa Ferreira,Curitiba,Casa e Cozinha,Jogo de Panelas,1,599.90,Cancelado
+808,2025-07-26,Thiago Gomes Ferreira,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+565,2025-07-01,Sofia Almeida Gomes,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+787,2025-02-20,Sofia Almeida Gomes,Salvador,Livros,Livro de Dados,1,109.90,concluído
+191,2025-05-20,Bruno Souza Santos,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,concluído
+1697,2025-06-26,Ana Ferreira Costa,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+1144,2025-10-06,Maria Oliveira Souza,Belo Horizonte,Casa e Cozinha,Liquidificador,2,189.90,concluído
+295,2025-10-29,Karina Santos Costa,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+548,2025-01-12,Gabi Almeida Almeida,Recife,Esporte,Tapete de Yoga,3,119.90,concluído
+901,2025-08-16,Gabi Silva Gomes,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+677,2025-10-16,Rafael Ferreira Oliveira,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,CONCLUÍDO
+1325,2025-05-13,Carla Rodrigues Costa,Campinas,Beleza,Kit Skincare,2,159.90,concluído
+315,2025-10-10,Carla Almeida Santos,Rio de Janeiro,Esporte,Tapete de Yoga,1,119.90,CONCLUÍDO
+1494,2025-12-28,Elisa Costa Ferreira,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,concluído
+1809,2025-12-31,Felipe Rodrigues Rodrigues,Salvador,Livros,Livro de Python,3,89.90,CONCLUÍDO
+1168,2025-06-22,Maria Almeida Santos,Porto Alegre,Eletrônicos,Smartwatch,3,499.90,concluído
+1053,2025-10-08,Sofia Almeida Santos,Campinas,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1120,2025-04-04,Carla Costa Almeida,Salvador,Livros,Livro de Dados,2,109.90,concluído
+1559,2025-05-02,Karina Costa Oliveira,São Paulo,Livros,Romance Nacional,2,49.90,concluído
+1737,2025-11-04,Gabi Rodrigues Costa,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,concluído
+253,2025-10-29,Elisa Gomes Gomes,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+1539,2025-10-11,Elisa Santos Silva,Porto Alegre,Eletrônicos,Caixa de Som,2,349.90,concluído
+1445,2025-04-21,Lucas Costa Souza,Recife,Livros,Livro de Python,1,89.90,concluído
+754,2025-12-31,Vera Rodrigues Oliveira,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+584,2025-05-22,Otávio Costa Souza,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,concluído
+669,2025-09-07,Nina Gomes Souza,Brasília,Livros,Livro de Python,1,89.90,concluído
+711,2025-03-30,Thiago Silva Oliveira,Curitiba,Beleza,Secador de Cabelo,1,229.90,Concluído
+943,2025-08-03,João Rodrigues Silva,Porto Alegre,Livros,Livro de Dados,3,109.90,cancelado
+685,2025-05-04,Carla Almeida Santos,Fortaleza,Livros,Romance Nacional,1,49.90,CONCLUÍDO
+827,2025-12-31,Karina Costa Santos,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+919,2025-12-31,Gabi Ferreira Ferreira,Campinas,Beleza,Secador de Cabelo,1,229.90,cancelado
+1310,2025-06-05,Otávio Pereira Costa,Belo Horizonte,Casa e Cozinha,Liquidificador,3,189.90,concluído
+1135,2025-02-10,Bruno Gomes Ferreira,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+1813,2025-09-25,Nina Silva Souza,Brasília,Casa e Cozinha,Cafeteira,2,279.90,cancelado
+448,2025-10-21,Maria Costa Almeida,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1597,2025-12-08,Elisa Souza Oliveira,Recife,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+51,2025-10-03,Nina Santos Pereira,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+1414,2025-07-26,Paula Ferreira Pereira,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1380,2025-03-08,Ana Costa Gomes,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1183,2025-05-28,Maria Costa Ferreira,Porto Alegre,Beleza,Secador de Cabelo,2,229.90,Pendente
+1127,2025-04-13,Gabi Silva Gomes,Brasília,Esporte,Tapete de Yoga,1,119.90,concluído
+735,2025-08-15,Bruno Oliveira Ferreira,Curitiba,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1370,2025-11-25,Lucas Rodrigues Almeida,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,concluído
+1038,2025-10-10,Paula Costa Silva,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+636,2025-08-31,Iara Gomes Gomes,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+397,2025-10-09,Diego Almeida Rodrigues,São Paulo,Beleza,Kit Skincare,1,159.90,pendente
+1780,2025-12-31,Heitor Gomes Almeida,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+722,2025-12-01,Karina Ferreira Almeida,Fortaleza,Beleza,Perfume 100ml,1,319.90,CONCLUÍDO
+139,2025-09-18,Carla Gomes Silva,Recife,Livros,Livro de Dados,1,109.90,concluído
+1612,2025-05-31,Heitor Almeida Santos,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+83,2025-12-14,Diego Oliveira Costa,Fortaleza,Esporte,Bicicleta Urbana,3,1499.90,concluído
+978,2025-10-28,Carla Oliveira Rodrigues,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+1050,2025-06-11,Felipe Ferreira Rodrigues,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+727,2025-09-12,Nina Ferreira Ferreira,São Paulo,Beleza,Kit Skincare,3,159.90,concluído
+603,2025-06-18,Sofia Rodrigues Almeida,Fortaleza,Beleza,Perfume 100ml,2,319.90,concluído
+160,2025-08-31,Felipe Santos Almeida,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+888,2025-11-27,Heitor Ferreira Rodrigues,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+1359,2025-11-13,Heitor Costa Rodrigues,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1136,2025-01-23,Karina Silva Costa,Belo Horizonte,Esporte,Tênis de Corrida,1,399.90,concluído
+718,2025-07-24,Vera Pereira Gomes,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+109,2025-10-31,Maria Pereira Santos,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,concluído
+767,2025-06-18,Karina Silva Ferreira,Brasília,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1912,2025-12-31,Gabi Costa Rodrigues,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+1233,2025-06-02,Felipe Gomes Almeida,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1576,2025-12-31,Otávio Costa Souza,Campinas,Beleza,Perfume 100ml,2,319.90,concluído
+1842,2025-12-15,Diego Ferreira Oliveira,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+106,2025-07-29,Nina Pereira Almeida,São Paulo,Beleza,Perfume 100ml,1,319.90,concluído
+852,2025-12-31,Ana Silva Pereira,Campinas,Esporte,Halteres 10kg,1,249.90,Cancelado
+268,2025-09-19,Lucas Silva Pereira,Rio de Janeiro,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1857,2025-04-11,Thiago Pereira Ferreira,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,concluído
+1418,2025-03-11,Nina Ferreira Ferreira,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+761,2025-08-07,Carla Almeida Santos,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+953,2025-08-15,Sofia Ferreira Oliveira,Salvador,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1985,2025-12-31,Diego Silva Costa,Salvador,Livros,Livro de Python,1,89.90,Concluído
+818,2025-10-26,Iara Silva Pereira,Brasília,Casa e Cozinha,Liquidificador,1,189.90,cancelado
+997,2025-11-07,Maria Costa Rodrigues,Recife,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1464,2025-05-03,Carla Gomes Silva,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+900,2025-11-27,Karina Silva Ferreira,Belo Horizonte,Eletrônicos,Fone Bluetooth,2,199.90,Pendente
+466,2025-03-15,Karina Rodrigues Costa,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,pendente
+1982,2025-08-14,Otávio Pereira Gomes,Porto Alegre,Casa e Cozinha,Cafeteira,2,279.90,concluído
+292,2025-11-24,Felipe Costa Gomes,Porto Alegre,Eletrônicos,Smartwatch,2,499.90,concluído
+501,2025-04-01,Vera Almeida Souza,Brasília,Livros,Livro de Python,3,89.90,cancelado
+1996,2025-11-27,Elisa Souza Rodrigues,Recife,Beleza,Perfume 100ml,2,319.90,Concluído
+619,2025-02-06,Elisa Souza Ferreira,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1434,2025-11-11,Karina Silva Silva,Porto Alegre,Beleza,Perfume 100ml,2,319.90,cancelado
+1604,2025-09-08,Iara Silva Santos,Salvador,Casa e Cozinha,Air Fryer,1,429.90,pendente
+1678,2025-07-17,Lucas Oliveira Ferreira,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1698,2025-04-10,Diego Almeida Gomes,Belo Horizonte,Beleza,Perfume 100ml,2,319.90,concluído
+442,2025-05-15,Heitor Ferreira Rodrigues,Campinas,Eletrônicos,Fone Bluetooth,1,199.90,Concluído
+33,2025-05-01,Paula Souza Ferreira,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+407,2025-11-26,Rafael Santos Oliveira,Rio de Janeiro,Casa e Cozinha,Cafeteira,3,279.90,concluído
+998,2025-01-02,Heitor Gomes Gomes,São Paulo,Esporte,Tapete de Yoga,1,119.90,pendente
+645,2025-06-05,Lucas Gomes Costa,Brasília,Casa e Cozinha,Liquidificador,3,189.90,concluído
+1738,2025-05-07,Carla Almeida Gomes,Salvador,Esporte,Halteres 10kg,1,249.90,Concluído
+1606,2025-06-30,Paula Santos Silva,São Paulo,Esporte,Halteres 10kg,3,249.90,cancelado
+614,2025-11-08,Sofia Costa Gomes,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+770,2025-03-27,Rafael Souza Santos,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+784,2025-06-28,Felipe Rodrigues Ferreira,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,concluído
+845,2025-05-07,Vera Oliveira Souza,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+237,2025-11-03,Vera Souza Oliveira,Porto Alegre,Beleza,Secador de Cabelo,1,229.90,concluído
+612,2025-05-23,Heitor Pereira Santos,Curitiba,Livros,Romance Nacional,2,49.90,concluído
+1859,2025-08-08,Iara Silva Santos,Campinas,Livros,Livro de Python,1,89.90,concluído
+151,2025-05-09,Heitor Pereira Costa,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+424,2025-05-28,Paula Ferreira Silva,Recife,Esporte,Bicicleta Urbana,2,1499.90,pendente
+1277,2025-08-17,Paula Silva Santos,Salvador,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+259,2025-10-11,Gabi Gomes Pereira,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1875,2025-12-26,Sofia Costa Gomes,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+1031,2025-10-13,Heitor Costa Souza,Porto Alegre,Livros,Livro de Python,3,89.90,pendente
+1252,2025-05-21,Gabi Costa Santos,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,Pendente
+835,2025-04-17,Iara Gomes Gomes,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+1073,2025-08-24,Nina Santos Pereira,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+515,2025-05-05,Lucas Rodrigues Almeida,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+1318,2025-06-25,Otávio Santos Costa,Brasília,Casa e Cozinha,Cafeteira,2,279.90,pendente
+1557,2025-04-26,Diego Oliveira Ferreira,São Paulo,Eletrônicos,Caixa de Som,1,349.90,concluído
+1987,2025-08-23,Ana Rodrigues Silva,São Paulo,Beleza,Perfume 100ml,1,319.90,concluído
+956,2025-05-28,Maria Pereira Santos,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1264,2025-12-31,Heitor Costa Almeida,Campinas,Esporte,Halteres 10kg,1,249.90,cancelado
+1323,2025-08-22,Ana Costa Costa,Fortaleza,Beleza,Secador de Cabelo,3,229.90,concluído
+1994,2025-04-02,Otávio Pereira Gomes,Recife,Esporte,Halteres 10kg,1,249.90,concluído
+1453,2025-09-28,Diego Souza Pereira,Brasília,Beleza,Secador de Cabelo,1,229.90,Cancelado
+1611,2025-12-02,Heitor Almeida Silva,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+1004,2025-12-25,Sofia Rodrigues Pereira,Brasília,Livros,Livro de Python,2,89.90,concluído
+1084,2025-07-03,Felipe Almeida Silva,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+944,2025-07-24,João Silva Almeida,Brasília,Livros,Romance Nacional,3,49.90,concluído
+589,2025-07-22,Ana Costa Rodrigues,Curitiba,Beleza,Secador de Cabelo,1,229.90,CONCLUÍDO
+1938,2025-08-18,Paula Souza Ferreira,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+279,2025-10-11,Ana Silva Ferreira,Brasília,Esporte,Tênis de Corrida,1,399.90,Cancelado
+773,2025-05-23,Karina Silva Costa,Campinas,Esporte,Tênis de Corrida,1,399.90,CONCLUÍDO
+1234,2025-04-12,Carla Oliveira Souza,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+87,2025-12-31,Ana Oliveira Pereira,Curitiba,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1840,2025-08-24,João Silva Silva,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+509,2025-08-20,Carla Almeida Almeida,Recife,Livros,Livro de Dados,1,109.90,Concluído
+226,2025-12-31,Heitor Ferreira Gomes,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+359,2025-04-06,Karina Ferreira Rodrigues,Brasília,Eletrônicos,Smartwatch,1,499.90,concluído
+1974,2025-07-28,Karina Santos Silva,Curitiba,Livros,Livro de Python,1,89.90,concluído
+1221,2025-08-09,Elisa Almeida Souza,Brasília,Livros,Livro de Dados,2,109.90,concluído
+1550,2025-05-16,Carla Santos Santos,Salvador,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1720,2025-12-31,Thiago Souza Gomes,Rio de Janeiro,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1594,2025-06-25,Karina Almeida Ferreira,Salvador,Livros,Romance Nacional,3,49.90,Concluído
+753,2025-10-02,Karina Rodrigues Almeida,Recife,Esporte,Tênis de Corrida,1,399.90,concluído
+1373,2025-01-05,Maria Ferreira Santos,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+1742,2025-03-06,Nina Ferreira Gomes,Rio de Janeiro,Livros,Livro de Python,1,89.90,CONCLUÍDO
+320,2025-07-31,Vera Silva Gomes,Rio de Janeiro,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+961,2025-12-31,Thiago Almeida Silva,Curitiba,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1795,2025-01-04,Paula Santos Ferreira,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+343,2025-06-02,Diego Santos Rodrigues,Porto Alegre,Beleza,Perfume 100ml,2,319.90,Concluído
+277,2025-12-31,Paula Ferreira Santos,Salvador,Eletrônicos,Caixa de Som,1,349.90,concluído
+807,2025-06-22,Heitor Souza Oliveira,Belo Horizonte,Livros,Romance Nacional,1,49.90,pendente
+117,2025-06-05,Felipe Rodrigues Ferreira,Recife,Esporte,Tênis de Corrida,1,399.90,Concluído
+1935,2025-07-04,Sofia Ferreira Oliveira,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+1026,2025-12-09,Heitor Almeida Santos,São Paulo,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+1337,2025-05-02,Nina Santos Pereira,Salvador,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+1529,2025-03-07,Ana Costa Gomes,Salvador,Beleza,Secador de Cabelo,2,229.90,Concluído
+558,2025-05-16,Karina Santos Ferreira,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+1390,2025-12-12,Maria Pereira Ferreira,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1969,2025-11-22,Gabi Santos Rodrigues,Curitiba,Beleza,Perfume 100ml,1,319.90,concluído
+18,2025-05-09,Lucas Rodrigues Pereira,Campinas,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1477,2025-12-06,Karina Rodrigues Costa,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1699,2025-09-16,Diego Santos Rodrigues,São Paulo,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1093,2025-02-04,João Almeida Rodrigues,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,Cancelado
+313,2025-06-14,Lucas Ferreira Costa,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+1326,2025-04-29,Gabi Pereira Costa,Curitiba,Esporte,Tapete de Yoga,1,119.90,cancelado
+756,2025-09-10,Lucas Souza Oliveira,Curitiba,Livros,Livro de Python,2,89.90,concluído
+1906,2025-12-31,Felipe Costa Rodrigues,Belo Horizonte,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1495,2025-12-31,Lucas Pereira Gomes,Campinas,Eletrônicos,Caixa de Som,2,349.90,concluído
+1463,2025-06-12,Vera Costa Oliveira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1094,2025-02-27,Ana Gomes Almeida,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+367,2025-01-26,Felipe Gomes Gomes,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1601,2025-09-02,Nina Ferreira Gomes,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+1745,2025-01-01,Lucas Souza Souza,Porto Alegre,Livros,Livro de Dados,2,109.90,concluído
+1775,2025-02-25,Karina Silva Silva,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1774,2025-12-31,Carla Costa Rodrigues,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1235,2025-07-20,Sofia Souza Almeida,Salvador,Livros,Livro de Python,3,89.90,concluído
+1278,2025-09-08,Diego Rodrigues Costa,São Paulo,Eletrônicos,Caixa de Som,1,349.90,concluído
+1741,2025-08-23,Thiago Costa Ferreira,Fortaleza,Livros,Livro de Dados,1,109.90,Concluído
+484,2025-03-16,Ana Santos Costa,Campinas,Casa e Cozinha,Air Fryer,2,429.90,concluído
+344,2025-05-19,Ana Rodrigues Oliveira,Belo Horizonte,Esporte,Tênis de Corrida,1,399.90,Concluído
+1419,2025-07-01,Diego Ferreira Costa,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+964,2025-12-30,Elisa Santos Oliveira,Brasília,Beleza,Secador de Cabelo,2,229.90,concluído
+1123,2025-09-28,Heitor Santos Ferreira,Belo Horizonte,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+591,2025-07-10,João Santos Gomes,Belo Horizonte,Livros,Livro de Dados,2,109.90,concluído
+361,2025-09-09,Lucas Rodrigues Almeida,Brasília,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1173,2025-06-16,Ana Silva Pereira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,Concluído
+107,2025-07-25,Rafael Souza Santos,Belo Horizonte,Livros,Romance Nacional,1,49.90,Concluído
+1844,2025-08-09,Diego Rodrigues Santos,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+475,2025-08-23,Karina Oliveira Ferreira,Recife,Esporte,Tênis de Corrida,1,399.90,cancelado
+1458,2025-10-05,Sofia Santos Almeida,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1067,2025-11-24,Lucas Silva Pereira,Brasília,Beleza,Perfume 100ml,1,319.90,Concluído
+342,2025-04-18,Sofia Souza Pereira,Recife,Casa e Cozinha,Liquidificador,2,189.90,concluído
+639,2025-08-05,Bruno Rodrigues Souza,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+839,2025-04-14,Rafael Ferreira Santos,Curitiba,Esporte,Bicicleta Urbana,2,1499.90,Concluído
+470,2025-02-11,Ana Rodrigues Oliveira,Salvador,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1909,2025-01-29,Diego Rodrigues Costa,Fortaleza,Beleza,Perfume 100ml,1,319.90,concluído
+1977,2025-05-26,Vera Oliveira Souza,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+893,2025-09-04,Nina Ferreira Gomes,Campinas,Beleza,Perfume 100ml,1,319.90,Cancelado
+291,2025-12-31,Ana Silva Pereira,Fortaleza,Beleza,Kit Skincare,1,159.90,pendente
+1786,2025-05-24,Maria Oliveira Souza,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+306,2025-08-06,Gabi Gomes Pereira,São Paulo,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+928,2025-12-31,Thiago Gomes Almeida,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,CONCLUÍDO
+1292,2025-08-07,Nina Almeida Ferreira,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1729,2025-07-05,Rafael Pereira Gomes,Brasília,Livros,Romance Nacional,1,49.90,concluído
+163,2025-12-25,Nina Gomes Oliveira,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+513,2025-02-26,João Almeida Rodrigues,Recife,Livros,Livro de Dados,3,109.90,concluído
+103,2025-12-17,Elisa Gomes Gomes,Fortaleza,Livros,Livro de Dados,3,109.90,concluído
+1498,2025-03-11,Elisa Souza Oliveira,Campinas,Esporte,Tapete de Yoga,2,119.90,Concluído
+1334,2025-11-04,Paula Santos Silva,São Paulo,Beleza,Secador de Cabelo,3,229.90,pendente
+190,2025-04-11,Ana Costa Costa,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,concluído
+326,2025-08-15,Paula Santos Santos,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,Cancelado
+185,2025-12-31,Otávio Costa Souza,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,Pendente
+1290,2025-09-14,Sofia Souza Costa,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+99,2025-06-05,Gabi Souza Ferreira,Recife,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+747,2025-10-03,Nina Oliveira Ferreira,Campinas,Beleza,Kit Skincare,2,159.90,concluído
+782,2025-12-31,Carla Souza Oliveira,Salvador,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+75,2025-11-13,Gabi Almeida Gomes,Fortaleza,Beleza,Kit Skincare,2,159.90,concluído
+401,2025-05-23,Lucas Ferreira Costa,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1088,2025-12-31,Heitor Silva Santos,Curitiba,Beleza,Kit Skincare,1,159.90,CONCLUÍDO
+1907,2025-10-27,Iara Rodrigues Silva,Belo Horizonte,Eletrônicos,Smartwatch,2,499.90,concluído
+1060,2025-11-06,Maria Rodrigues Pereira,Campinas,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+1662,2025-07-14,Elisa Pereira Santos,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1957,2025-07-08,Thiago Souza Gomes,Brasília,Casa e Cozinha,Air Fryer,2,429.90,concluído
+346,2025-02-26,Bruno Pereira Gomes,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,pendente
+324,2025-04-25,Heitor Pereira Silva,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1648,2025-08-15,Karina Almeida Ferreira,Recife,Esporte,Tênis de Corrida,1,399.90,CONCLUÍDO
+533,2025-06-12,Sofia Rodrigues Gomes,Salvador,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1735,2025-03-04,Maria Almeida Souza,Curitiba,Livros,Livro de Dados,1,109.90,concluído
+552,2025-12-09,Paula Ferreira Almeida,Rio de Janeiro,Eletrônicos,Smartwatch,1,499.90,Pendente
+1823,2025-01-05,Diego Almeida Pereira,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,pendente
+1522,2025-04-16,Paula Souza Rodrigues,Campinas,Livros,Romance Nacional,1,49.90,concluído
+523,2025-02-28,Gabi Souza Santos,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+1717,2025-04-13,Diego Rodrigues Oliveira,Salvador,Livros,Livro de Python,1,89.90,concluído
+184,2025-06-11,Nina Santos Rodrigues,Porto Alegre,Livros,Livro de Python,1,89.90,concluído
+1512,2025-08-14,Diego Almeida Gomes,Campinas,Esporte,Tapete de Yoga,1,119.90,concluído
+913,2025-12-31,Thiago Rodrigues Silva,Belo Horizonte,Eletrônicos,Caixa de Som,2,349.90,cancelado
+1719,2025-10-15,Thiago Pereira Santos,Salvador,Beleza,Kit Skincare,1,159.90,cancelado
+1789,2025-05-17,Sofia Souza Pereira,São Paulo,Beleza,Secador de Cabelo,1,229.90,Concluído
+42,2025-12-31,Heitor Costa Pereira,Campinas,Beleza,Kit Skincare,3,159.90,concluído
+781,2025-10-22,Karina Santos Costa,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+737,2025-08-28,Maria Ferreira Pereira,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+707,2025-09-19,Carla Rodrigues Costa,Fortaleza,Casa e Cozinha,Cafeteira,3,279.90,pendente
+1171,2025-05-26,Heitor Almeida Silva,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+797,2025-08-29,Vera Silva Gomes,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,cancelado
+45,2025-06-05,Gabi Ferreira Pereira,Recife,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1902,2025-08-02,Diego Silva Costa,Belo Horizonte,Esporte,Bicicleta Urbana,3,1499.90,concluído
+133,2025-09-13,Nina Pereira Almeida,Belo Horizonte,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1748,2025-10-13,Ana Ferreira Costa,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+1154,2025-02-04,Paula Santos Almeida,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1703,2025-03-25,Maria Oliveira Ferreira,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+1546,2025-12-26,Gabi Santos Rodrigues,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1230,2025-09-25,Iara Ferreira Costa,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,Concluído
+1835,2025-08-12,Vera Costa Santos,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+1502,2025-12-01,Maria Almeida Santos,Belo Horizonte,Esporte,Halteres 10kg,1,249.90,concluído
+596,2025-08-04,Carla Gomes Souza,São Paulo,Livros,Livro de Python,3,89.90,concluído
+510,2025-09-05,Paula Ferreira Santos,Recife,Livros,Livro de Python,1,89.90,concluído
+562,2025-02-22,João Silva Almeida,Recife,Esporte,Halteres 10kg,1,249.90,cancelado
+830,2025-06-15,Gabi Souza Ferreira,Recife,Eletrônicos,Smartwatch,1,499.90,concluído
+724,2025-09-30,Thiago Pereira Ferreira,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+644,2025-10-14,Rafael Ferreira Santos,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+447,2025-03-23,Diego Rodrigues Costa,Salvador,Livros,Romance Nacional,1,49.90,Concluído
+1910,2025-04-09,Bruno Santos Silva,Rio de Janeiro,Esporte,Tapete de Yoga,3,119.90,CONCLUÍDO
+828,2025-11-22,Diego Almeida Rodrigues,Curitiba,Livros,Romance Nacional,1,49.90,concluído
+345,2025-08-16,Heitor Oliveira Costa,São Paulo,Beleza,Kit Skincare,1,159.90,cancelado
+774,2025-12-31,Bruno Gomes Ferreira,São Paulo,Eletrônicos,Caixa de Som,1,349.90,pendente
+1231,2025-06-20,Ana Oliveira Silva,Porto Alegre,Beleza,Perfume 100ml,1,319.90,pendente
+159,2025-06-26,Karina Silva Almeida,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,Concluído
+1931,2025-01-01,Bruno Gomes Ferreira,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+764,2025-02-04,Otávio Pereira Pereira,Brasília,Casa e Cozinha,Air Fryer,1,429.90,Pendente
+1343,2025-07-22,Ana Gomes Pereira,Recife,Beleza,Perfume 100ml,1,319.90,CONCLUÍDO
+1243,2025-07-18,Bruno Souza Ferreira,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+906,2025-12-08,Paula Souza Ferreira,Salvador,Livros,Livro de Dados,1,109.90,concluído
+1644,2025-12-14,Vera Oliveira Souza,Porto Alegre,Beleza,Kit Skincare,1,159.90,concluído
+1261,2025-07-07,Vera Rodrigues Almeida,Curitiba,Esporte,Tênis de Corrida,2,399.90,concluído
+1040,2025-12-28,Paula Ferreira Silva,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,pendente
+1023,2025-10-01,Ana Almeida Pereira,Rio de Janeiro,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1731,2025-12-31,Nina Santos Oliveira,Porto Alegre,Livros,Livro de Dados,1,109.90,Cancelado
+660,2025-04-18,Paula Ferreira Pereira,Salvador,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1616,2025-12-09,Ana Costa Costa,Campinas,Eletrônicos,Smartwatch,1,499.90,concluído
+1074,2025-10-29,Ana Santos Souza,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+895,2025-12-31,Felipe Almeida Silva,Campinas,Livros,Livro de Dados,1,109.90,Concluído
+1877,2025-07-14,Sofia Almeida Souza,Belo Horizonte,Casa e Cozinha,Liquidificador,1,189.90,pendente
+421,2025-07-20,Gabi Santos Rodrigues,Recife,Esporte,Bicicleta Urbana,1,1499.90,cancelado
+557,2025-06-23,Thiago Almeida Pereira,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1640,2025-01-25,Vera Costa Oliveira,Campinas,Beleza,Perfume 100ml,1,319.90,Cancelado
+1395,2025-04-01,Gabi Santos Rodrigues,Campinas,Beleza,Kit Skincare,2,159.90,concluído
+1852,2025-05-15,Carla Oliveira Rodrigues,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,pendente
+1598,2025-12-31,Paula Costa Silva,Porto Alegre,Eletrônicos,Smartwatch,1,499.90,concluído
+788,2025-08-29,Bruno Santos Gomes,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+308,2025-01-05,Vera Santos Ferreira,Salvador,Livros,Livro de Python,1,89.90,Pendente
+907,2025-12-24,Lucas Oliveira Santos,Fortaleza,Casa e Cozinha,Cafeteira,3,279.90,concluído
+910,2025-04-17,Gabi Santos Silva,Recife,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+837,2025-02-07,Diego Rodrigues Costa,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1995,2025-08-01,Diego Silva Costa,São Paulo,Esporte,Bicicleta Urbana,2,1499.90,cancelado
+206,2025-07-11,Gabi Santos Silva,Fortaleza,Beleza,Perfume 100ml,2,319.90,CONCLUÍDO
+1680,2025-02-18,Rafael Santos Oliveira,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+1765,2025-08-16,Iara Silva Ferreira,Recife,Esporte,Halteres 10kg,1,249.90,cancelado
+1908,2025-04-18,Nina Pereira Gomes,Campinas,Esporte,Tapete de Yoga,1,119.90,Cancelado
+792,2025-07-10,Nina Oliveira Ferreira,Recife,Eletrônicos,Fone Bluetooth,2,199.90,pendente
+1762,2025-07-12,Rafael Pereira Gomes,Porto Alegre,Esporte,Halteres 10kg,2,249.90,concluído
+1188,2025-04-14,Nina Oliveira Ferreira,São Paulo,Livros,Livro de Python,1,89.90,CONCLUÍDO
+892,2025-08-15,Diego Rodrigues Costa,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1562,2025-05-03,Maria Oliveira Souza,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+490,2025-10-30,Lucas Rodrigues Almeida,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+1459,2025-01-01,Diego Souza Ferreira,Curitiba,Beleza,Perfume 100ml,1,319.90,Cancelado
+220,2025-12-31,Bruno Rodrigues Souza,Fortaleza,Livros,Livro de Python,2,89.90,concluído
+573,2025-09-10,Maria Ferreira Santos,Curitiba,Eletrônicos,Smartwatch,1,499.90,concluído
+1404,2025-06-15,Sofia Costa Oliveira,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1492,2025-06-24,Karina Costa Santos,Campinas,Eletrônicos,Caixa de Som,1,349.90,cancelado
+340,2025-10-23,Heitor Oliveira Ferreira,Recife,Esporte,Bicicleta Urbana,3,1499.90,Cancelado
+1249,2025-07-16,Elisa Santos Oliveira,Brasília,Livros,Romance Nacional,3,49.90,Cancelado
+942,2025-07-24,Karina Costa Oliveira,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+1926,2025-10-02,Karina Costa Gomes,Curitiba,Livros,Livro de Python,2,89.90,concluído
+453,2025-05-04,Nina Pereira Gomes,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1596,2025-06-05,Nina Souza Santos,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+505,2025-12-06,Ana Santos Souza,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+196,2025-11-29,Paula Ferreira Costa,Salvador,Beleza,Kit Skincare,3,159.90,Concluído
+256,2025-12-24,Paula Silva Pereira,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1771,2025-10-29,Gabi Santos Ferreira,Belo Horizonte,Livros,Livro de Python,1,89.90,concluído
+553,2025-06-06,Otávio Ferreira Souza,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1258,2025-06-26,Bruno Pereira Santos,Salvador,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1170,2025-06-29,Diego Almeida Pereira,Salvador,Beleza,Secador de Cabelo,2,229.90,concluído
+1544,2025-01-15,Carla Gomes Santos,Brasília,Livros,Livro de Dados,1,109.90,cancelado
+329,2025-07-22,Diego Rodrigues Costa,Fortaleza,Eletrônicos,Smartwatch,2,499.90,concluído
+36,2025-01-03,Ana Oliveira Almeida,Fortaleza,Livros,Livro de Dados,1,109.90,pendente
+1538,2025-10-14,Heitor Pereira Santos,Curitiba,Livros,Romance Nacional,1,49.90,cancelado
+1920,2025-07-26,Gabi Pereira Santos,Belo Horizonte,Livros,Livro de Python,2,89.90,concluído
+417,2025-05-30,Heitor Costa Costa,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+785,2025-12-31,Vera Souza Pereira,Brasília,Esporte,Bicicleta Urbana,1,1499.90,concluído
+352,2025-06-29,Ana Rodrigues Costa,Salvador,Casa e Cozinha,Air Fryer,1,429.90,pendente
+451,2025-09-09,Heitor Costa Souza,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+649,2025-08-15,Paula Santos Silva,Rio de Janeiro,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1197,2025-10-10,Nina Almeida Gomes,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1134,2025-08-07,Thiago Almeida Pereira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+48,2025-09-28,Elisa Almeida Santos,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+311,2025-07-23,Elisa Souza Rodrigues,Campinas,Esporte,Bicicleta Urbana,1,1499.90,Pendente
+485,2025-05-27,Diego Ferreira Costa,Brasília,Casa e Cozinha,Air Fryer,1,429.90,concluído
+725,2025-11-24,Heitor Pereira Costa,Campinas,Beleza,Kit Skincare,1,159.90,pendente
+1826,2025-11-18,Vera Oliveira Souza,Fortaleza,Beleza,Perfume 100ml,2,319.90,concluído
+547,2025-06-08,Gabi Costa Rodrigues,Rio de Janeiro,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1700,2025-05-09,Lucas Rodrigues Almeida,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,Concluído
+1831,2025-03-13,Felipe Almeida Silva,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+1267,2025-09-28,Maria Rodrigues Pereira,São Paulo,Livros,Livro de Dados,1,109.90,Cancelado
+452,2025-12-16,Paula Ferreira Silva,Rio de Janeiro,Eletrônicos,Caixa de Som,2,349.90,concluído
+473,2025-10-17,Heitor Santos Almeida,Campinas,Livros,Romance Nacional,1,49.90,concluído
+493,2025-06-05,Ana Almeida Gomes,Campinas,Livros,Livro de Python,1,89.90,concluído
+1753,2025-11-19,Carla Almeida Gomes,Curitiba,Casa e Cozinha,Cafeteira,2,279.90,concluído
+583,2025-09-27,Gabi Souza Santos,Salvador,Esporte,Halteres 10kg,1,249.90,concluído
+1730,2025-01-14,Otávio Rodrigues Santos,Fortaleza,Eletrônicos,Smartwatch,2,499.90,pendente
+1279,2025-02-23,Bruno Santos Silva,Salvador,Livros,Livro de Dados,1,109.90,concluído
+692,2025-05-22,João Almeida Costa,Recife,Eletrônicos,Smartwatch,1,499.90,Pendente
+229,2025-01-06,Carla Oliveira Souza,Recife,Livros,Livro de Dados,1,109.90,Pendente
+21,2025-10-20,Heitor Almeida Gomes,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+1617,2025-08-12,Vera Ferreira Rodrigues,Curitiba,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1161,2025-01-26,Otávio Rodrigues Santos,Fortaleza,Eletrônicos,Fone Bluetooth,2,199.90,Concluído
+1353,2025-10-04,Felipe Rodrigues Santos,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1574,2025-07-07,Gabi Oliveira Silva,Belo Horizonte,Eletrônicos,Caixa de Som,2,349.90,Pendente
+420,2025-07-30,Vera Almeida Santos,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+867,2025-11-03,Sofia Souza Pereira,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,cancelado
+1777,2025-02-17,Diego Ferreira Costa,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+197,2025-04-12,Rafael Souza Costa,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1811,2025-08-11,Karina Silva Costa,Salvador,Esporte,Tapete de Yoga,2,119.90,concluído
+1533,2025-03-16,Felipe Gomes Costa,Fortaleza,Livros,Romance Nacional,1,49.90,Concluído
+1565,2025-07-11,Paula Santos Santos,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1964,2025-12-31,João Souza Silva,Fortaleza,Esporte,Tapete de Yoga,1,119.90,Concluído
+1933,2025-02-08,Carla Almeida Almeida,Recife,Esporte,Tênis de Corrida,1,399.90,Concluído
+1572,2025-10-24,Iara Almeida Ferreira,Fortaleza,Beleza,Perfume 100ml,2,319.90,Concluído
+144,2025-07-08,Nina Almeida Gomes,Recife,Beleza,Secador de Cabelo,2,229.90,Cancelado
+85,2025-06-10,Heitor Ferreira Rodrigues,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+112,2025-07-18,Nina Costa Gomes,Fortaleza,Livros,Livro de Dados,1,109.90,cancelado
+1501,2025-03-28,Bruno Silva Costa,Campinas,Eletrônicos,Caixa de Som,1,349.90,concluído
+252,2025-09-24,Karina Santos Costa,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+371,2025-06-11,Heitor Silva Santos,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,concluído
+287,2025-01-21,Vera Oliveira Souza,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+245,2025-05-29,Elisa Oliveira Souza,Belo Horizonte,Esporte,Tênis de Corrida,1,399.90,concluído
+1527,2025-03-16,Elisa Souza Ferreira,Salvador,Esporte,Bicicleta Urbana,1,1499.90,Cancelado
+793,2025-12-31,Iara Gomes Rodrigues,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+896,2025-12-31,Lucas Souza Gomes,Recife,Beleza,Secador de Cabelo,1,229.90,Concluído
+976,2025-12-08,Paula Costa Silva,Campinas,Beleza,Secador de Cabelo,1,229.90,Cancelado
+222,2025-04-19,Lucas Souza Santos,Campinas,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1220,2025-08-31,Sofia Souza Pereira,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+1865,2025-12-31,Lucas Souza Gomes,Curitiba,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1287,2025-07-20,Carla Pereira Gomes,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+876,2025-06-18,Diego Souza Ferreira,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,concluído
+105,2025-02-15,Karina Costa Gomes,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+1663,2025-06-13,Elisa Gomes Rodrigues,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1773,2025-02-16,Maria Oliveira Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+862,2025-01-14,Paula Santos Gomes,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1163,2025-12-22,Nina Pereira Costa,Curitiba,Casa e Cozinha,Cafeteira,3,279.90,Concluído
+1047,2025-01-18,Nina Ferreira Ferreira,Curitiba,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+568,2025-07-13,Heitor Almeida Santos,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1754,2025-08-28,João Almeida Rodrigues,Brasília,Eletrônicos,Fone Bluetooth,2,199.90,Concluído
+1461,2025-08-02,Heitor Gomes Silva,São Paulo,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+1836,2025-12-31,Nina Santos Santos,São Paulo,Livros,Livro de Dados,3,109.90,concluído
+1014,2025-05-23,Gabi Ferreira Pereira,Curitiba,Esporte,Tapete de Yoga,1,119.90,concluído
+1939,2025-01-22,Bruno Santos Silva,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1652,2025-07-04,Karina Ferreira Almeida,Recife,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1998,2025-11-19,Vera Pereira Ferreira,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,concluído
+7,2025-12-31,Iara Gomes Souza,Porto Alegre,Esporte,Halteres 10kg,1,249.90,Concluído
+1571,2025-07-02,Elisa Souza Rodrigues,Brasília,Beleza,Perfume 100ml,1,319.90,concluído
+1981,2025-07-25,Ana Rodrigues Souza,Curitiba,Casa e Cozinha,Jogo de Panelas,2,599.90,cancelado
+1761,2025-05-15,Karina Silva Ferreira,São Paulo,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+255,2025-09-03,Rafael Santos Oliveira,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,concluído
+518,2025-03-27,Elisa Costa Costa,Rio de Janeiro,Livros,Romance Nacional,2,49.90,CONCLUÍDO
+1929,2025-07-06,Rafael Oliveira Silva,Fortaleza,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1603,2025-05-25,Lucas Oliveira Santos,São Paulo,Livros,Livro de Python,1,89.90,concluído
+1983,2025-07-26,Rafael Souza Santos,Brasília,Beleza,Perfume 100ml,1,319.90,CONCLUÍDO
+1638,2025-09-09,Sofia Souza Gomes,Fortaleza,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1567,2025-12-31,Karina Almeida Ferreira,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1101,2025-10-14,Paula Oliveira Souza,Salvador,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+941,2025-06-25,Nina Ferreira Ferreira,Belo Horizonte,Beleza,Kit Skincare,2,159.90,concluído
+1164,2025-10-27,Elisa Almeida Souza,Fortaleza,Livros,Livro de Python,1,89.90,Concluído
+555,2025-09-13,Elisa Ferreira Rodrigues,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+1469,2025-06-10,Vera Gomes Souza,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,cancelado
+992,2025-05-21,João Almeida Almeida,Curitiba,Livros,Livro de Dados,2,109.90,concluído
+803,2025-03-24,Paula Ferreira Pereira,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,pendente
+504,2025-06-17,Nina Almeida Gomes,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+1890,2025-05-18,Karina Silva Gomes,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1018,2025-05-30,Heitor Souza Santos,Fortaleza,Beleza,Perfume 100ml,3,319.90,concluído
+1327,2025-07-19,Paula Souza Ferreira,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,concluído
+1758,2025-07-12,João Rodrigues Oliveira,Rio de Janeiro,Esporte,Halteres 10kg,1,249.90,cancelado
+1545,2025-07-24,Nina Pereira Costa,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1799,2025-12-30,Paula Santos Ferreira,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,cancelado
+1513,2025-08-12,Bruno Ferreira Santos,Curitiba,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1999,2025-12-31,Nina Almeida Ferreira,Recife,Esporte,Tapete de Yoga,1,119.90,concluído
+1936,2025-04-06,Nina Costa Gomes,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+1963,2025-12-09,Carla Almeida Almeida,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+597,2025-07-31,Elisa Ferreira Rodrigues,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1481,2025-11-19,Heitor Costa Pereira,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1796,2025-06-18,Heitor Souza Souza,Rio de Janeiro,Eletrônicos,Teclado Mecânico,2,289.90,Concluído
+1792,2025-12-31,Ana Costa Gomes,Curitiba,Beleza,Secador de Cabelo,1,229.90,concluído
+356,2025-09-12,Elisa Ferreira Rodrigues,Salvador,Esporte,Halteres 10kg,1,249.90,concluído
+1066,2025-11-17,Nina Santos Santos,Curitiba,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1192,2025-09-02,Heitor Souza Santos,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,pendente
+948,2025-11-09,Maria Ferreira Santos,Curitiba,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+419,2025-09-24,Bruno Oliveira Rodrigues,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,Concluído
+658,2025-07-01,Rafael Oliveira Silva,Campinas,Casa e Cozinha,Cafeteira,1,279.90,CONCLUÍDO
+1643,2025-04-17,Elisa Souza Oliveira,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+1112,2025-12-31,Nina Santos Pereira,Campinas,Casa e Cozinha,Cafeteira,1,279.90,Pendente
+1460,2025-08-18,Otávio Oliveira Costa,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+1621,2025-04-10,Karina Silva Almeida,Belo Horizonte,Livros,Livro de Dados,1,109.90,cancelado
+1405,2025-07-27,Gabi Santos Silva,Campinas,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1408,2025-12-31,João Rodrigues Costa,Salvador,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+390,2025-10-05,Gabi Ferreira Ferreira,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+605,2025-10-26,Rafael Oliveira Silva,Curitiba,Esporte,Tapete de Yoga,1,119.90,concluído
+1556,2025-03-08,Heitor Ferreira Souza,Recife,Esporte,Tapete de Yoga,1,119.90,concluído
+1743,2025-04-02,Felipe Souza Oliveira,Rio de Janeiro,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1256,2025-09-29,Vera Almeida Gomes,Brasília,Beleza,Perfume 100ml,1,319.90,cancelado
+1940,2025-12-31,Bruno Oliveira Ferreira,Belo Horizonte,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1350,2025-05-17,Karina Silva Oliveira,São Paulo,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1372,2025-05-01,Nina Ferreira Ferreira,São Paulo,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+869,2025-06-15,Bruno Silva Pereira,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1225,2025-08-01,Otávio Pereira Costa,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+541,2025-09-01,Rafael Santos Oliveira,Porto Alegre,Livros,Livro de Python,2,89.90,concluído
+571,2025-12-09,Iara Santos Ferreira,Fortaleza,Beleza,Perfume 100ml,2,319.90,concluído
+843,2025-10-02,Karina Almeida Ferreira,Fortaleza,Beleza,Perfume 100ml,1,319.90,concluído
+1385,2025-09-17,Maria Oliveira Souza,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+1061,2025-07-01,Iara Silva Pereira,Salvador,Esporte,Bicicleta Urbana,2,1499.90,cancelado
+687,2025-05-29,Diego Almeida Gomes,São Paulo,Livros,Romance Nacional,1,49.90,concluído
+393,2025-09-09,Otávio Pereira Pereira,Recife,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1927,2025-06-07,Sofia Souza Almeida,São Paulo,Casa e Cozinha,Cafeteira,1,279.90,concluído
+714,2025-03-18,Karina Costa Pereira,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+1916,2025-04-20,Nina Santos Pereira,Porto Alegre,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1628,2025-09-09,Nina Costa Gomes,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+491,2025-12-31,Diego Rodrigues Santos,Rio de Janeiro,Esporte,Tênis de Corrida,2,399.90,concluído
+664,2025-08-20,Gabi Oliveira Silva,Recife,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+642,2025-10-11,Maria Costa Rodrigues,Fortaleza,Beleza,Perfume 100ml,3,319.90,concluído
+467,2025-03-04,Carla Almeida Almeida,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+1630,2025-04-08,Sofia Souza Ferreira,Porto Alegre,Esporte,Halteres 10kg,1,249.90,Pendente
+1218,2025-04-07,Ana Rodrigues Oliveira,Fortaleza,Esporte,Bicicleta Urbana,3,1499.90,concluído
+592,2025-11-17,Ana Almeida Pereira,Campinas,Casa e Cozinha,Cafeteira,1,279.90,concluído
+556,2025-05-17,Nina Pereira Gomes,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+550,2025-10-24,Thiago Rodrigues Silva,Curitiba,Livros,Livro de Dados,2,109.90,concluído
+1289,2025-01-21,Iara Santos Oliveira,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+516,2025-12-14,Heitor Oliveira Silva,Fortaleza,Beleza,Perfume 100ml,1,319.90,concluído
+129,2025-08-28,Iara Ferreira Costa,Curitiba,Eletrônicos,Caixa de Som,1,349.90,cancelado
+1294,2025-09-19,Otávio Pereira Pereira,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+1263,2025-07-12,Karina Almeida Ferreira,Brasília,Beleza,Perfume 100ml,1,319.90,concluído
+1790,2025-08-01,Iara Silva Gomes,Campinas,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1092,2025-06-07,Vera Rodrigues Oliveira,Recife,Eletrônicos,Caixa de Som,1,349.90,cancelado
+702,2025-10-02,Nina Ferreira Ferreira,São Paulo,Esporte,Halteres 10kg,1,249.90,concluído
+1003,2025-02-10,Maria Pereira Ferreira,São Paulo,Esporte,Halteres 10kg,1,249.90,Concluído
+1417,2025-12-27,Sofia Pereira Almeida,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+187,2025-02-05,Sofia Santos Almeida,Salvador,Livros,Romance Nacional,2,49.90,concluído
+1833,2025-12-31,Iara Ferreira Costa,Campinas,Esporte,Halteres 10kg,1,249.90,Concluído
+1937,2025-03-11,Iara Silva Pereira,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,Cancelado
+1705,2025-02-14,João Rodrigues Costa,São Paulo,Casa e Cozinha,Jogo de Panelas,2,599.90,cancelado
+1176,2025-07-11,Lucas Souza Oliveira,Brasília,Beleza,Secador de Cabelo,2,229.90,concluído
+1354,2025-06-24,Iara Silva Ferreira,Campinas,Livros,Livro de Python,2,89.90,pendente
+1228,2025-05-20,Carla Gomes Santos,Salvador,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1564,2025-07-25,Maria Rodrigues Pereira,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+1398,2025-11-08,Karina Costa Santos,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1148,2025-08-13,Paula Ferreira Silva,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1928,2025-12-31,Carla Almeida Gomes,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+1885,2025-12-31,Karina Costa Gomes,Campinas,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1410,2025-12-31,João Almeida Rodrigues,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1552,2025-11-04,Lucas Rodrigues Almeida,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+791,2025-09-25,Lucas Santos Rodrigues,Brasília,Eletrônicos,Caixa de Som,3,349.90,concluído
+1850,2025-06-27,Heitor Almeida Santos,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1048,2025-12-31,Carla Almeida Santos,Recife,Beleza,Perfume 100ml,1,319.90,concluído
+963,2025-11-13,Bruno Silva Souza,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+632,2025-10-29,Otávio Souza Santos,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+670,2025-10-19,Heitor Oliveira Ferreira,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,concluído
+1740,2025-10-12,Otávio Gomes Costa,Campinas,Eletrônicos,Caixa de Som,1,349.90,concluído
+1097,2025-05-20,Karina Santos Silva,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+1659,2025-01-08,Vera Santos Ferreira,Salvador,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+88,2025-05-15,Vera Souza Oliveira,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,pendente
+1332,2025-04-29,Otávio Costa Souza,Campinas,Casa e Cozinha,Air Fryer,1,429.90,concluído
+952,2025-12-31,Ana Gomes Pereira,Porto Alegre,Livros,Livro de Dados,3,109.90,concluído
+576,2025-01-05,Nina Ferreira Ferreira,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+806,2025-01-05,Iara Ferreira Pereira,Salvador,Livros,Livro de Dados,2,109.90,concluído
+569,2025-02-02,Ana Costa Gomes,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+757,2025-09-15,Rafael Ferreira Oliveira,Curitiba,Esporte,Tapete de Yoga,2,119.90,concluído
+1681,2025-12-29,João Silva Almeida,Porto Alegre,Livros,Romance Nacional,3,49.90,concluído
+1314,2025-06-09,João Costa Souza,Rio de Janeiro,Esporte,Tênis de Corrida,1,399.90,concluído
+299,2025-09-06,Sofia Ferreira Oliveira,Campinas,Esporte,Tênis de Corrida,3,399.90,Pendente
+1443,2025-12-02,Sofia Ferreira Oliveira,Salvador,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+174,2025-11-16,Thiago Silva Oliveira,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1151,2025-11-13,Heitor Almeida Silva,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+136,2025-12-30,Lucas Rodrigues Pereira,Curitiba,Beleza,Perfume 100ml,2,319.90,concluído
+855,2025-09-13,Sofia Almeida Gomes,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,concluído
+1872,2025-09-18,Carla Souza Santos,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+1229,2025-08-31,Rafael Souza Santos,Salvador,Esporte,Tênis de Corrida,1,399.90,concluído
+887,2025-04-13,Gabi Santos Rodrigues,Brasília,Livros,Livro de Python,2,89.90,concluído
+154,2025-02-15,Bruno Gomes Ferreira,Belo Horizonte,Livros,Romance Nacional,1,49.90,concluído
+1584,2025-02-18,Thiago Costa Ferreira,Fortaleza,Esporte,Halteres 10kg,1,249.90,concluído
+1019,2025-01-27,Heitor Oliveira Gomes,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+590,2025-02-12,Vera Santos Ferreira,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+1068,2025-12-31,Sofia Costa Oliveira,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+704,2025-09-09,Felipe Gomes Costa,Recife,Livros,Livro de Python,1,89.90,concluído
+1832,2025-07-22,Iara Rodrigues Silva,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,concluído
+323,2025-05-27,Gabi Oliveira Pereira,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+1302,2025-09-12,Maria Rodrigues Pereira,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+1925,2025-02-03,Otávio Gomes Gomes,São Paulo,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1324,2025-10-29,Karina Costa Santos,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1688,2025-09-30,Nina Santos Santos,Porto Alegre,Livros,Livro de Dados,1,109.90,concluído
+1044,2025-03-13,Lucas Oliveira Costa,Fortaleza,Esporte,Tapete de Yoga,1,119.90,Cancelado
+1881,2025-05-18,Ana Costa Costa,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+982,2025-05-05,Maria Souza Costa,Porto Alegre,Beleza,Perfume 100ml,2,319.90,concluído
+924,2025-12-31,Nina Rodrigues Santos,Fortaleza,Esporte,Tênis de Corrida,1,399.90,concluído
+1534,2025-07-05,Gabi Santos Rodrigues,Curitiba,Casa e Cozinha,Air Fryer,1,429.90,concluído
+461,2025-08-29,Diego Souza Pereira,Brasília,Livros,Romance Nacional,1,49.90,concluído
+1242,2025-04-23,Felipe Gomes Costa,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+922,2025-09-08,Nina Santos Oliveira,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+1673,2025-11-13,Sofia Almeida Gomes,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,pendente
+766,2025-04-28,Maria Costa Rodrigues,Curitiba,Esporte,Tapete de Yoga,2,119.90,concluído
+1488,2025-11-05,Karina Silva Costa,Brasília,Esporte,Halteres 10kg,1,249.90,concluído
+1376,2025-10-10,Nina Santos Rodrigues,Fortaleza,Casa e Cozinha,Cafeteira,2,279.90,concluído
+395,2025-12-31,Nina Gomes Souza,Brasília,Livros,Livro de Python,1,89.90,Concluído
+57,2025-08-15,Iara Silva Gomes,Rio de Janeiro,Eletrônicos,Caixa de Som,2,349.90,Concluído
+1962,2025-05-29,Otávio Gomes Costa,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1599,2025-05-25,Maria Ferreira Santos,Rio de Janeiro,Beleza,Secador de Cabelo,2,229.90,cancelado
+657,2025-10-23,Sofia Santos Almeida,Fortaleza,Esporte,Tênis de Corrida,3,399.90,concluído
+88,2025-05-15,Vera Souza Oliveira,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,pendente
+885,2025-07-12,Nina Santos Oliveira,Recife,Beleza,Kit Skincare,1,159.90,concluído
+1541,2025-12-31,João Silva Almeida,Rio de Janeiro,Esporte,Tênis de Corrida,3,399.90,CONCLUÍDO
+1670,2025-07-05,Sofia Almeida Santos,Recife,Livros,Livro de Python,1,89.90,concluído
+833,2025-08-03,Nina Ferreira Gomes,São Paulo,Casa e Cozinha,Cafeteira,1,279.90,concluído
+538,2025-06-24,Nina Pereira Almeida,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+462,2025-05-30,Paula Ferreira Santos,Campinas,Eletrônicos,Smartwatch,1,499.90,Concluído
+741,2025-01-26,Otávio Oliveira Costa,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1282,2025-02-23,Elisa Ferreira Rodrigues,Campinas,Beleza,Kit Skincare,1,159.90,Concluído
+1684,2025-05-04,Karina Oliveira Ferreira,Curitiba,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1941,2025-07-09,Lucas Ferreira Costa,Porto Alegre,Beleza,Kit Skincare,1,159.90,cancelado
+1284,2025-09-14,Maria Costa Almeida,Campinas,Beleza,Perfume 100ml,2,319.90,concluído
+506,2025-06-10,Heitor Oliveira Rodrigues,Belo Horizonte,Esporte,Tênis de Corrida,1,399.90,concluído
+1978,2025-10-20,Karina Santos Oliveira,Brasília,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1160,2025-12-21,Heitor Almeida Ferreira,Brasília,Beleza,Kit Skincare,1,159.90,concluído
+149,2025-09-03,Iara Rodrigues Santos,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1052,2025-11-30,Ana Oliveira Silva,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+1690,2025-02-09,Heitor Oliveira Gomes,Porto Alegre,Eletrônicos,Caixa de Som,2,349.90,Concluído
+140,2025-09-12,Bruno Souza Santos,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1558,2025-07-27,Carla Souza Santos,Curitiba,Livros,Livro de Python,2,89.90,concluído
+1761,2025-05-15,Karina Silva Ferreira,São Paulo,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+1917,2025-06-17,Carla Almeida Almeida,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+261,2025-07-02,Gabi Costa Souza,Curitiba,Livros,Livro de Python,3,89.90,concluído
+1367,2025-05-26,Nina Rodrigues Pereira,Porto Alegre,Livros,Romance Nacional,1,49.90,concluído
+300,2025-03-15,Paula Pereira Pereira,Curitiba,Eletrônicos,Smartwatch,1,499.90,CONCLUÍDO
+146,2025-02-08,Paula Santos Santos,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1109,2025-11-07,Gabi Ferreira Costa,Rio de Janeiro,Livros,Livro de Python,1,89.90,concluído
+1285,2025-03-19,Elisa Gomes Costa,Recife,Casa e Cozinha,Cafeteira,1,279.90,cancelado
+1298,2025-02-06,Felipe Rodrigues Santos,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+1133,2025-06-21,Heitor Souza Santos,Porto Alegre,Livros,Livro de Python,3,89.90,concluído
+1800,2025-07-17,Vera Santos Oliveira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+354,2025-02-26,Maria Oliveira Ferreira,Campinas,Livros,Romance Nacional,1,49.90,concluído
+203,2025-09-24,Nina Gomes Almeida,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,concluído
+439,2025-08-07,Karina Ferreira Rodrigues,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,Concluído
+981,2025-01-06,Nina Pereira Costa,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1883,2025-12-31,Karina Rodrigues Almeida,Curitiba,Esporte,Halteres 10kg,1,249.90,concluído
+1944,2025-06-26,Bruno Ferreira Santos,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+1360,2025-10-05,Rafael Ferreira Santos,Recife,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+387,2025-11-02,Felipe Almeida Silva,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+438,2025-06-13,Carla Ferreira Ferreira,Rio de Janeiro,Casa e Cozinha,Cafeteira,1,279.90,cancelado
+1641,2025-05-06,Iara Oliveira Santos,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+984,2025-05-19,Gabi Pereira Costa,São Paulo,Casa e Cozinha,Cafeteira,2,279.90,pendente
+500,2025-12-31,Diego Rodrigues Santos,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+1874,2025-12-20,Karina Silva Ferreira,Recife,Casa e Cozinha,Air Fryer,1,429.90,concluído
+281,2025-06-13,Heitor Gomes Almeida,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+622,2025-06-23,Maria Souza Costa,Fortaleza,Beleza,Perfume 100ml,2,319.90,Cancelado
+19,2025-05-28,Ana Costa Gomes,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+1087,2025-03-22,Heitor Silva Santos,Brasília,Esporte,Tapete de Yoga,1,119.90,Concluído
+1793,2025-10-05,Maria Ferreira Santos,Campinas,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+545,2025-04-02,Gabi Ferreira Pereira,Campinas,Esporte,Tênis de Corrida,1,399.90,concluído
+1364,2025-06-29,Sofia Costa Oliveira,Brasília,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+1075,2025-10-16,Ana Rodrigues Souza,Recife,Beleza,Secador de Cabelo,1,229.90,Pendente
+231,2025-08-28,Heitor Oliveira Gomes,Curitiba,Eletrônicos,Teclado Mecânico,1,289.90,Concluído
+25,2025-06-18,Heitor Silva Pereira,Fortaleza,Beleza,Perfume 100ml,1,319.90,concluído
+1615,2025-12-31,Nina Oliveira Ferreira,Rio de Janeiro,Livros,Romance Nacional,2,49.90,concluído
+1045,2025-02-09,Nina Gomes Rodrigues,Fortaleza,Casa e Cozinha,Liquidificador,3,189.90,concluído
+123,2025-09-01,Felipe Costa Gomes,Curitiba,Esporte,Tênis de Corrida,1,399.90,Concluído
+762,2025-09-17,Lucas Souza Santos,Belo Horizonte,Beleza,Secador de Cabelo,2,229.90,concluído
+23,2025-02-19,Maria Costa Rodrigues,Recife,Casa e Cozinha,Cafeteira,1,279.90,Cancelado
+801,2025-12-31,Bruno Santos Gomes,Belo Horizonte,Beleza,Perfume 100ml,2,319.90,Pendente
+1437,2025-07-26,Nina Santos Pereira,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+1530,2025-02-25,Maria Pereira Santos,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+273,2025-11-18,Maria Rodrigues Pereira,Salvador,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+616,2025-05-24,Diego Costa Gomes,Salvador,Beleza,Secador de Cabelo,1,229.90,concluído
+302,2025-02-13,Carla Almeida Costa,Campinas,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+415,2025-10-11,Felipe Gomes Gomes,Brasília,Livros,Livro de Dados,1,109.90,concluído
+476,2025-12-27,Paula Gomes Almeida,Campinas,Livros,Livro de Python,2,89.90,concluído
+1783,2025-06-04,Iara Rodrigues Silva,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1147,2025-09-02,Heitor Souza Santos,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+1746,2025-09-17,Elisa Costa Ferreira,Porto Alegre,Esporte,Tênis de Corrida,1,399.90,concluído
+847,2025-01-24,Diego Costa Gomes,Recife,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1193,2025-12-31,Bruno Pereira Gomes,Salvador,Casa e Cozinha,Cafeteira,1,279.90,pendente
+380,2025-08-15,Gabi Costa Souza,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+1345,2025-12-31,Diego Ferreira Oliveira,Recife,Eletrônicos,Smartwatch,1,499.90,cancelado
+1618,2025-11-10,João Rodrigues Oliveira,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,concluído
+137,2025-02-24,Heitor Costa Rodrigues,Rio de Janeiro,Livros,Livro de Python,2,89.90,concluído
+979,2025-12-21,Karina Silva Oliveira,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,concluído
+1712,2025-08-21,Sofia Almeida Gomes,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1718,2025-12-18,Thiago Almeida Silva,Fortaleza,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1965,2025-02-27,Gabi Costa Souza,São Paulo,Esporte,Halteres 10kg,2,249.90,Concluído
+1119,2025-07-12,Karina Costa Santos,Fortaleza,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+1352,2025-07-09,Sofia Almeida Santos,Campinas,Casa e Cozinha,Air Fryer,2,429.90,cancelado
+914,2025-11-30,Nina Pereira Gomes,Curitiba,Livros,Romance Nacional,1,49.90,Pendente
+403,2025-05-06,Maria Ferreira Almeida,Fortaleza,Esporte,Bicicleta Urbana,2,1499.90,CONCLUÍDO
+1711,2025-10-08,Nina Pereira Gomes,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+383,2025-07-21,Nina Oliveira Ferreira,Rio de Janeiro,Beleza,Secador de Cabelo,2,229.90,concluído
+1169,2025-02-08,João Gomes Rodrigues,Rio de Janeiro,Esporte,Bicicleta Urbana,1,1499.90,concluído
+177,2025-07-06,Maria Oliveira Souza,Porto Alegre,Esporte,Halteres 10kg,1,249.90,concluído
+332,2025-03-01,Maria Pereira Ferreira,Recife,Eletrônicos,Smartwatch,1,499.90,Pendente
+50,2025-01-24,Elisa Pereira Santos,Belo Horizonte,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1911,2025-05-25,Heitor Rodrigues Oliveira,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,Pendente
+282,2025-06-26,Lucas Pereira Almeida,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+499,2025-03-15,Diego Oliveira Costa,Campinas,Livros,Livro de Dados,3,109.90,concluído
+1039,2025-08-06,Sofia Rodrigues Almeida,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+822,2025-04-07,Sofia Souza Gomes,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,concluído
+1847,2025-01-27,Felipe Oliveira Santos,Belo Horizonte,Livros,Livro de Dados,1,109.90,CONCLUÍDO
+1899,2025-06-13,Lucas Souza Souza,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1980,2025-08-26,Bruno Oliveira Ferreira,Salvador,Esporte,Bicicleta Urbana,1,1499.90,concluído
+539,2025-01-01,Rafael Souza Costa,Fortaleza,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+179,2025-04-14,Karina Costa Gomes,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,Concluído
+134,2025-08-11,Nina Ferreira Ferreira,Salvador,Esporte,Tênis de Corrida,1,399.90,concluído
+1904,2025-05-07,Ana Gomes Pereira,Brasília,Esporte,Halteres 10kg,1,249.90,Cancelado
+1900,2025-10-10,Maria Ferreira Santos,São Paulo,Livros,Romance Nacional,1,49.90,CONCLUÍDO
+1438,2025-02-04,Iara Gomes Souza,Salvador,Livros,Romance Nacional,1,49.90,cancelado
+1142,2025-02-13,Nina Pereira Almeida,São Paulo,Beleza,Perfume 100ml,3,319.90,CONCLUÍDO
+894,2025-12-31,Felipe Oliveira Almeida,Belo Horizonte,Beleza,Kit Skincare,1,159.90,concluído
+572,2025-09-15,Paula Santos Santos,São Paulo,Livros,Livro de Dados,2,109.90,cancelado
+69,2025-10-30,Bruno Silva Costa,Recife,Casa e Cozinha,Air Fryer,1,429.90,concluído
+971,2025-03-25,Otávio Pereira Gomes,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+858,2025-07-09,Vera Santos Ferreira,Recife,Eletrônicos,Smartwatch,1,499.90,Concluído
+1950,2025-01-08,Sofia Souza Gomes,Fortaleza,Esporte,Bicicleta Urbana,2,1499.90,concluído
+1845,2025-06-17,Maria Costa Ferreira,Curitiba,Livros,Romance Nacional,1,49.90,concluído
+1882,2025-06-26,Otávio Gomes Costa,Campinas,Livros,Romance Nacional,2,49.90,Concluído
+755,2025-12-31,Sofia Almeida Gomes,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1421,2025-12-31,João Almeida Rodrigues,Salvador,Livros,Livro de Dados,2,109.90,concluído
+1076,2025-01-19,Diego Santos Rodrigues,Curitiba,Casa e Cozinha,Cafeteira,2,279.90,concluído
+1451,2025-07-07,Sofia Rodrigues Gomes,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+43,2025-03-17,Otávio Rodrigues Santos,Curitiba,Esporte,Tapete de Yoga,2,119.90,concluído
+881,2025-10-24,Heitor Pereira Silva,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1432,2025-12-20,Carla Santos Santos,Fortaleza,Beleza,Perfume 100ml,2,319.90,concluído
+1627,2025-04-15,Carla Costa Almeida,Rio de Janeiro,Eletrônicos,Smartwatch,1,499.90,concluído
+751,2025-11-06,João Rodrigues Gomes,Campinas,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+1017,2025-01-06,Karina Rodrigues Costa,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,Cancelado
+898,2025-12-03,Lucas Souza Santos,Belo Horizonte,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1915,2025-05-22,Carla Rodrigues Costa,Belo Horizonte,Esporte,Tapete de Yoga,2,119.90,pendente
+1153,2025-12-06,Lucas Pereira Gomes,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+1240,2025-10-27,Elisa Almeida Souza,São Paulo,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1517,2025-05-02,Ana Costa Costa,Salvador,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+271,2025-05-26,Otávio Pereira Gomes,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1322,2025-12-31,Carla Santos Ferreira,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+337,2025-12-04,Ana Gomes Pereira,Salvador,Livros,Livro de Python,2,89.90,Cancelado
+208,2025-06-20,Otávio Silva Oliveira,Porto Alegre,Livros,Romance Nacional,3,49.90,concluído
+238,2025-11-29,Ana Rodrigues Oliveira,Salvador,Eletrônicos,Teclado Mecânico,1,289.90,cancelado
+1436,2025-06-19,Thiago Costa Pereira,São Paulo,Beleza,Secador de Cabelo,2,229.90,concluído
+1656,2025-05-17,Karina Silva Gomes,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1808,2025-04-07,Otávio Silva Gomes,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+1462,2025-02-06,Bruno Pereira Santos,Campinas,Beleza,Secador de Cabelo,1,229.90,concluído
+469,2025-09-24,Thiago Almeida Silva,Brasília,Esporte,Tapete de Yoga,2,119.90,concluído
+1011,2025-09-03,Heitor Gomes Silva,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+1732,2025-04-24,Iara Pereira Rodrigues,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+1196,2025-02-06,Karina Santos Oliveira,Brasília,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1399,2025-11-03,Bruno Souza Gomes,Rio de Janeiro,Livros,Romance Nacional,1,49.90,Cancelado
+697,2025-07-03,Heitor Almeida Ferreira,Rio de Janeiro,Eletrônicos,Teclado Mecânico,1,289.90,Concluído
+458,2025-05-29,Ana Oliveira Almeida,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,CONCLUÍDO
+375,2025-07-04,Gabi Almeida Silva,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,concluído
+620,2025-07-17,Bruno Rodrigues Silva,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+90,2025-01-29,Sofia Souza Ferreira,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+772,2025-02-05,Nina Gomes Oliveira,São Paulo,Esporte,Tapete de Yoga,2,119.90,concluído
+1583,2025-07-19,Elisa Gomes Rodrigues,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+362,2025-08-25,João Gomes Rodrigues,Fortaleza,Esporte,Tênis de Corrida,1,399.90,cancelado
+1340,2025-06-20,Bruno Rodrigues Silva,Brasília,Livros,Romance Nacional,1,49.90,concluído
+1653,2025-04-24,Otávio Santos Rodrigues,Salvador,Livros,Romance Nacional,2,49.90,concluído
+1525,2025-07-17,Vera Pereira Gomes,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,concluído
+1589,2025-12-06,Rafael Ferreira Costa,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+794,2025-07-25,Heitor Pereira Santos,Campinas,Esporte,Bicicleta Urbana,2,1499.90,pendente
+12,2025-10-03,Carla Rodrigues Oliveira,Salvador,Esporte,Tapete de Yoga,1,119.90,concluído
+511,2025-05-26,Gabi Costa Souza,Salvador,Livros,Livro de Dados,1,109.90,Concluído
+996,2025-04-12,Sofia Rodrigues Almeida,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+988,2025-05-16,Karina Silva Silva,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+408,2025-10-30,Ana Ferreira Costa,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+158,2025-04-28,Ana Rodrigues Silva,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1715,2025-10-19,Felipe Silva Costa,Campinas,Casa e Cozinha,Cafeteira,1,279.90,concluído
+318,2025-05-05,Karina Santos Ferreira,Curitiba,Livros,Romance Nacional,1,49.90,concluído
+1407,2025-08-31,Carla Almeida Santos,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+225,2025-12-11,Heitor Costa Costa,Brasília,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+874,2025-01-09,Rafael Costa Ferreira,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+679,2025-11-13,Maria Ferreira Almeida,Curitiba,Livros,Livro de Python,2,89.90,concluído
+1232,2025-01-05,Sofia Ferreira Oliveira,Fortaleza,Eletrônicos,Smartwatch,1,499.90,Concluído
+595,2025-10-29,Diego Ferreira Oliveira,Campinas,Livros,Romance Nacional,2,49.90,CONCLUÍDO
+82,2025-12-29,Karina Ferreira Almeida,São Paulo,Beleza,Perfume 100ml,2,319.90,concluído
+334,2025-10-17,Gabi Almeida Gomes,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1749,2025-07-31,Karina Santos Oliveira,São Paulo,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+601,2025-11-18,Lucas Silva Pereira,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+926,2025-12-28,Paula Santos Gomes,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,concluído
+357,2025-10-01,Lucas Almeida Pereira,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1006,2025-09-07,Felipe Santos Almeida,Brasília,Casa e Cozinha,Air Fryer,3,429.90,concluído
+1059,2025-08-30,Maria Oliveira Souza,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,Pendente
+1895,2025-05-10,Ana Gomes Rodrigues,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+241,2025-06-23,Vera Santos Ferreira,Brasília,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1200,2025-02-19,Maria Ferreira Pereira,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,pendente
+519,2025-09-07,Heitor Pereira Santos,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+100,2025-07-04,Karina Costa Pereira,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+1841,2025-03-26,Elisa Silva Costa,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+1339,2025-01-03,Felipe Costa Rodrigues,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+1098,2025-08-27,Heitor Oliveira Silva,Porto Alegre,Beleza,Secador de Cabelo,2,229.90,concluído
+1642,2025-10-08,Paula Souza Rodrigues,Recife,Eletrônicos,Smartwatch,1,499.90,concluído
+1891,2025-07-06,João Almeida Almeida,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+1158,2025-12-31,Nina Santos Pereira,Brasília,Casa e Cozinha,Liquidificador,2,189.90,CONCLUÍDO
+1428,2025-08-22,Diego Ferreira Oliveira,Salvador,Esporte,Bicicleta Urbana,2,1499.90,concluído
+563,2025-09-21,Gabi Costa Silva,Salvador,Livros,Livro de Python,1,89.90,concluído
+949,2025-02-14,Karina Santos Oliveira,Recife,Livros,Livro de Python,1,89.90,concluído
+372,2025-04-07,Iara Oliveira Santos,São Paulo,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1029,2025-03-11,João Almeida Costa,Curitiba,Beleza,Secador de Cabelo,1,229.90,pendente
+142,2025-04-19,Gabi Costa Santos,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,concluído
+911,2025-12-31,Heitor Santos Almeida,Recife,Beleza,Kit Skincare,1,159.90,Concluído
+1037,2025-12-31,Heitor Silva Pereira,Salvador,Eletrônicos,Smartwatch,1,499.90,concluído
+58,2025-04-03,Felipe Pereira Pereira,Fortaleza,Esporte,Bicicleta Urbana,1,1499.90,CONCLUÍDO
+1600,2025-12-01,Elisa Souza Ferreira,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1383,2025-06-16,Felipe Rodrigues Ferreira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,Concluído
+1767,2025-10-17,Ana Rodrigues Costa,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1880,2025-06-03,Nina Pereira Costa,Recife,Beleza,Kit Skincare,1,159.90,concluído
+263,2025-07-29,Vera Almeida Souza,Recife,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1975,2025-01-26,Maria Oliveira Ferreira,Curitiba,Eletrônicos,Caixa de Som,1,349.90,concluído
+1896,2025-12-31,Sofia Rodrigues Almeida,Porto Alegre,Esporte,Bicicleta Urbana,3,1499.90,concluído
+195,2025-06-05,Otávio Oliveira Costa,Belo Horizonte,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+841,2025-05-13,Lucas Ferreira Oliveira,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,concluído
+1257,2025-05-11,Gabi Costa Santos,Brasília,Esporte,Halteres 10kg,1,249.90,concluído
+444,2025-11-07,Ana Almeida Pereira,São Paulo,Beleza,Secador de Cabelo,1,229.90,concluído
+925,2025-07-01,Ana Costa Rodrigues,Porto Alegre,Beleza,Secador de Cabelo,2,229.90,concluído
+1751,2025-12-31,Gabi Costa Rodrigues,Curitiba,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1442,2025-01-24,Iara Silva Silva,Belo Horizonte,Eletrônicos,Smartwatch,1,499.90,pendente
+1592,2025-03-28,Bruno Oliveira Ferreira,Belo Horizonte,Casa e Cozinha,Air Fryer,1,429.90,concluído
+1132,2025-07-14,Ana Almeida Pereira,Fortaleza,Beleza,Secador de Cabelo,1,229.90,concluído
+635,2025-09-05,Iara Souza Pereira,São Paulo,Esporte,Bicicleta Urbana,1,1499.90,concluído
+662,2025-05-13,Iara Silva Gomes,Brasília,Esporte,Tapete de Yoga,1,119.90,concluído
+71,2025-02-28,Felipe Costa Gomes,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+962,2025-06-11,Diego Rodrigues Costa,Salvador,Esporte,Bicicleta Urbana,1,1499.90,Concluído
+1237,2025-12-27,Heitor Santos Ferreira,Belo Horizonte,Casa e Cozinha,Liquidificador,1,189.90,concluído
+495,2025-09-29,Gabi Costa Souza,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+691,2025-08-26,Nina Pereira Costa,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1535,2025-10-07,Sofia Souza Costa,Salvador,Livros,Livro de Dados,1,109.90,concluído
+778,2025-06-07,Otávio Rodrigues Rodrigues,Salvador,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+932,2025-03-10,Felipe Costa Rodrigues,Recife,Livros,Livro de Python,1,89.90,concluído
+193,2025-08-01,Maria Costa Almeida,Porto Alegre,Eletrônicos,Caixa de Som,2,349.90,Concluído
+1293,2025-09-02,Diego Silva Costa,Belo Horizonte,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1466,2025-02-06,Vera Almeida Santos,Brasília,Esporte,Bicicleta Urbana,1,1499.90,cancelado
+1702,2025-08-26,Karina Rodrigues Ferreira,Recife,Livros,Livro de Dados,1,109.90,cancelado
+1484,2025-09-19,Thiago Rodrigues Silva,Salvador,Casa e Cozinha,Cafeteira,1,279.90,concluído
+503,2025-11-26,Paula Ferreira Almeida,Campinas,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+170,2025-03-03,Elisa Gomes Gomes,Brasília,Esporte,Bicicleta Urbana,1,1499.90,pendente
+189,2025-08-02,Carla Oliveira Rodrigues,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+1114,2025-12-31,João Almeida Rodrigues,Fortaleza,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+517,2025-07-21,Ana Almeida Gomes,Salvador,Beleza,Perfume 100ml,1,319.90,concluído
+973,2025-12-31,Bruno Oliveira Ferreira,Salvador,Casa e Cozinha,Air Fryer,1,429.90,Concluído
+178,2025-11-16,Karina Rodrigues Almeida,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1555,2025-12-28,Gabi Ferreira Almeida,Brasília,Esporte,Bicicleta Urbana,2,1499.90,concluído
+999,2025-07-31,Paula Santos Santos,Fortaleza,Esporte,Tapete de Yoga,1,119.90,concluído
+80,2025-11-10,Karina Silva Gomes,Fortaleza,Livros,Livro de Python,1,89.90,concluído
+779,2025-04-19,Diego Souza Pereira,Brasília,Eletrônicos,Fone Bluetooth,2,199.90,concluído
+56,2025-09-18,Diego Oliveira Ferreira,Porto Alegre,Beleza,Kit Skincare,3,159.90,concluído
+1005,2025-11-21,Felipe Silva Costa,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+1403,2025-09-28,Rafael Santos Oliveira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,concluído
+719,2025-09-23,Paula Santos Ferreira,Rio de Janeiro,Livros,Romance Nacional,2,49.90,concluído
+1992,2025-06-16,Elisa Souza Rodrigues,Porto Alegre,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1271,2025-07-20,Nina Souza Santos,Campinas,Eletrônicos,Smartwatch,1,499.90,pendente
+1203,2025-12-31,João Gomes Rodrigues,Porto Alegre,Esporte,Tênis de Corrida,3,399.90,CONCLUÍDO
+1411,2025-12-31,Gabi Ferreira Costa,Fortaleza,Beleza,Kit Skincare,1,159.90,Pendente
+866,2025-06-11,Iara Gomes Souza,São Paulo,Livros,Livro de Dados,1,109.90,concluído
+201,2025-06-10,Paula Souza Costa,Rio de Janeiro,Esporte,Tapete de Yoga,3,119.90,concluído
+1577,2025-02-02,Carla Ferreira Ferreira,Belo Horizonte,Beleza,Secador de Cabelo,1,229.90,concluído
+1104,2025-08-20,Heitor Gomes Almeida,Rio de Janeiro,Livros,Romance Nacional,1,49.90,concluído
+1542,2025-03-26,Carla Costa Rodrigues,Belo Horizonte,Casa e Cozinha,Air Fryer,1,429.90,concluído
+786,2025-10-21,Paula Ferreira Silva,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+1634,2025-01-20,Ana Almeida Pereira,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1764,2025-01-19,Lucas Ferreira Costa,Curitiba,Casa e Cozinha,Air Fryer,1,429.90,concluído
+970,2025-03-17,Diego Almeida Souza,Porto Alegre,Beleza,Perfume 100ml,2,319.90,Cancelado
+1435,2025-01-18,Diego Rodrigues Oliveira,Fortaleza,Eletrônicos,Smartwatch,1,499.90,concluído
+524,2025-04-08,Diego Ferreira Costa,Campinas,Livros,Livro de Python,1,89.90,concluído
+1913,2025-05-20,Carla Almeida Santos,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+1955,2025-07-21,Vera Rodrigues Almeida,Campinas,Beleza,Kit Skincare,1,159.90,concluído
+655,2025-01-15,Diego Silva Costa,São Paulo,Livros,Livro de Dados,2,109.90,concluído
+1024,2025-12-31,Iara Santos Oliveira,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+65,2025-06-04,Thiago Rodrigues Silva,Brasília,Beleza,Kit Skincare,1,159.90,concluído
+1007,2025-06-08,Iara Rodrigues Silva,Brasília,Casa e Cozinha,Liquidificador,1,189.90,pendente
+1391,2025-03-25,Thiago Costa Ferreira,Brasília,Livros,Livro de Dados,1,109.90,concluído
+1988,2025-06-16,Paula Souza Ferreira,Salvador,Eletrônicos,Caixa de Som,1,349.90,pendente
+1216,2025-02-04,Elisa Souza Rodrigues,Brasília,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1260,2025-07-18,João Almeida Costa,Belo Horizonte,Livros,Livro de Dados,1,109.90,concluído
+1301,2025-08-08,Felipe Almeida Gomes,Fortaleza,Esporte,Tapete de Yoga,1,119.90,cancelado
+980,2025-11-06,Gabi Rodrigues Costa,Recife,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1884,2025-09-19,Otávio Pereira Costa,Campinas,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+1208,2025-03-11,Sofia Ferreira Oliveira,Belo Horizonte,Livros,Romance Nacional,1,49.90,concluído
+1269,2025-12-31,Ana Gomes Pereira,Brasília,Casa e Cozinha,Cafeteira,1,279.90,Concluído
+878,2025-03-22,Maria Pereira Souza,Salvador,Esporte,Tapete de Yoga,2,119.90,concluído
+623,2025-08-15,Ana Oliveira Silva,Porto Alegre,Beleza,Secador de Cabelo,2,229.90,concluído
+427,2025-11-05,Lucas Silva Pereira,São Paulo,Esporte,Halteres 10kg,1,249.90,Concluído
+768,2025-08-06,Elisa Oliveira Rodrigues,Rio de Janeiro,Beleza,Perfume 100ml,1,319.90,concluído
+795,2025-06-20,Elisa Gomes Gomes,Brasília,Esporte,Tênis de Corrida,1,399.90,concluído
+703,2025-11-22,Gabi Almeida Silva,Campinas,Esporte,Halteres 10kg,1,249.90,Pendente
+615,2025-08-24,Sofia Santos Almeida,Fortaleza,Casa e Cozinha,Jogo de Panelas,2,599.90,concluído
+1224,2025-09-12,Carla Almeida Gomes,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,Cancelado
+1430,2025-05-26,Carla Rodrigues Costa,Recife,Esporte,Bicicleta Urbana,3,1499.90,concluído
+22,2025-05-18,Karina Santos Oliveira,Belo Horizonte,Casa e Cozinha,Liquidificador,2,189.90,concluído
+826,2025-09-08,Karina Santos Oliveira,Curitiba,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1355,2025-12-31,Lucas Ferreira Oliveira,Fortaleza,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+733,2025-08-04,Ana Gomes Almeida,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,concluído
+865,2025-05-07,Iara Oliveira Santos,Recife,Livros,Livro de Python,1,89.90,concluído
+244,2025-12-31,Karina Rodrigues Costa,Salvador,Casa e Cozinha,Liquidificador,1,189.90,pendente
+927,2025-08-18,Sofia Ferreira Oliveira,Recife,Beleza,Perfume 100ml,1,319.90,concluído
+520,2025-05-18,Bruno Pereira Santos,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+138,2025-06-26,Iara Souza Pereira,Campinas,Livros,Romance Nacional,1,49.90,concluído
+147,2025-11-29,Otávio Pereira Gomes,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1394,2025-12-31,Diego Santos Rodrigues,São Paulo,Beleza,Kit Skincare,1,159.90,concluído
+1590,2025-10-22,Vera Souza Oliveira,São Paulo,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+1696,2025-04-11,Thiago Costa Ferreira,Salvador,Casa e Cozinha,Liquidificador,1,189.90,Cancelado
+381,2025-08-14,Felipe Oliveira Almeida,Brasília,Eletrônicos,Teclado Mecânico,3,289.90,concluído
+425,2025-09-08,Diego Almeida Gomes,Recife,Esporte,Bicicleta Urbana,1,1499.90,concluído
+248,2025-09-21,Diego Ferreira Oliveira,Belo Horizonte,Eletrônicos,Teclado Mecânico,1,289.90,concluído
+606,2025-04-01,Carla Oliveira Rodrigues,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+64,2025-09-04,Gabi Ferreira Ferreira,Brasília,Beleza,Secador de Cabelo,1,229.90,concluído
+34,2025-12-04,Rafael Ferreira Costa,Rio de Janeiro,Beleza,Kit Skincare,1,159.90,concluído
+49,2025-10-26,Karina Silva Ferreira,Recife,Beleza,Perfume 100ml,1,319.90,Cancelado
+392,2025-12-27,Diego Almeida Rodrigues,São Paulo,Beleza,Secador de Cabelo,2,229.90,cancelado
+1669,2025-05-09,Sofia Rodrigues Gomes,Salvador,Beleza,Kit Skincare,1,159.90,concluído
+198,2025-04-22,Bruno Almeida Costa,Fortaleza,Livros,Livro de Dados,1,109.90,concluído
+1308,2025-12-31,Iara Rodrigues Silva,Campinas,Eletrônicos,Teclado Mecânico,2,289.90,concluído
+1110,2025-06-01,Sofia Almeida Souza,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,concluído
+429,2025-05-14,Diego Souza Souza,Fortaleza,Livros,Romance Nacional,1,49.90,Concluído
+1691,2025-01-22,João Rodrigues Silva,Recife,Eletrônicos,Caixa de Som,1,349.90,concluído
+621,2025-10-09,Bruno Oliveira Rodrigues,Curitiba,Eletrônicos,Caixa de Som,2,349.90,concluído
+832,2025-06-30,Carla Oliveira Souza,Fortaleza,Beleza,Kit Skincare,1,159.90,concluído
+1548,2025-05-09,Karina Santos Silva,Belo Horizonte,Livros,Romance Nacional,1,49.90,concluído
+496,2025-12-31,Bruno Silva Pereira,São Paulo,Eletrônicos,Caixa de Som,3,349.90,concluído
+628,2025-08-19,Paula Santos Almeida,Rio de Janeiro,Beleza,Perfume 100ml,2,319.90,concluído
+1424,2025-04-21,Bruno Santos Gomes,Rio de Janeiro,Livros,Livro de Dados,3,109.90,concluído
+148,2025-07-01,Paula Ferreira Almeida,Fortaleza,Casa e Cozinha,Liquidificador,1,189.90,concluído
+1876,2025-10-20,Felipe Gomes Almeida,São Paulo,Casa e Cozinha,Cafeteira,1,279.90,concluído
+296,2025-04-18,João Rodrigues Silva,Brasília,Livros,Livro de Python,2,89.90,Pendente
+1015,2025-10-31,Carla Almeida Santos,Belo Horizonte,Casa e Cozinha,Cafeteira,1,279.90,concluído
+221,2025-06-01,Bruno Silva Pereira,Salvador,Esporte,Tênis de Corrida,1,399.90,concluído
+1639,2025-10-10,Elisa Souza Oliveira,Campinas,Esporte,Halteres 10kg,1,249.90,concluído
+1034,2025-07-30,Maria Ferreira Almeida,São Paulo,Beleza,Kit Skincare,2,159.90,concluído
+1626,2025-08-09,Elisa Souza Rodrigues,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,cancelado
+1830,2025-07-07,Otávio Souza Ferreira,Salvador,Livros,Livro de Python,1,89.90,concluído
+2,2025-05-25,Karina Ferreira Almeida,São Paulo,Esporte,Tapete de Yoga,3,119.90,concluído
+1467,2025-03-29,Paula Costa Silva,Belo Horizonte,Livros,Livro de Dados,2,109.90,concluído
+386,2025-10-16,Paula Ferreira Costa,Fortaleza,Eletrônicos,Caixa de Som,1,349.90,concluído
+1543,2025-08-20,João Almeida Rodrigues,São Paulo,Livros,Romance Nacional,1,49.90,pendente
+1834,2025-05-18,Elisa Pereira Santos,Recife,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1422,2025-06-30,Heitor Gomes Gomes,Porto Alegre,Esporte,Tapete de Yoga,3,119.90,concluído
+1709,2025-08-14,Paula Oliveira Souza,São Paulo,Casa e Cozinha,Liquidificador,3,189.90,concluído
+319,2025-10-20,Lucas Costa Souza,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,Cancelado
+930,2025-07-01,Gabi Costa Santos,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1319,2025-05-22,Felipe Oliveira Almeida,São Paulo,Esporte,Tênis de Corrida,1,399.90,concluído
+1312,2025-06-20,Elisa Souza Ferreira,Porto Alegre,Beleza,Kit Skincare,1,159.90,Pendente
+463,2025-10-11,Iara Gomes Souza,Belo Horizonte,Casa e Cozinha,Cafeteira,2,279.90,concluído
+218,2025-08-28,Heitor Pereira Santos,Brasília,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1540,2025-12-31,Carla Rodrigues Oliveira,Rio de Janeiro,Beleza,Secador de Cabelo,1,229.90,concluído
+1409,2025-10-31,Gabi Costa Rodrigues,Recife,Eletrônicos,Fone Bluetooth,2,199.90,cancelado
+836,2025-06-16,Heitor Costa Pereira,Belo Horizonte,Beleza,Perfume 100ml,1,319.90,concluído
+1536,2025-09-15,Lucas Rodrigues Almeida,Campinas,Casa e Cozinha,Jogo de Panelas,2,599.90,pendente
+720,2025-05-29,Carla Almeida Almeida,Campinas,Livros,Livro de Python,2,89.90,concluído
+1182,2025-12-31,Bruno Santos Silva,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,concluído
+449,2025-08-15,Heitor Pereira Santos,Campinas,Livros,Livro de Dados,2,109.90,cancelado
+805,2025-05-31,Paula Souza Rodrigues,Curitiba,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1679,2025-04-09,Felipe Rodrigues Rodrigues,Porto Alegre,Esporte,Tapete de Yoga,1,119.90,concluído
+1346,2025-01-31,Maria Oliveira Souza,Curitiba,Beleza,Kit Skincare,1,159.90,concluído
+1072,2025-05-22,Felipe Rodrigues Rodrigues,Rio de Janeiro,Esporte,Bicicleta Urbana,1,1499.90,concluído
+809,2025-09-28,Sofia Costa Gomes,Campinas,Casa e Cozinha,Air Fryer,2,429.90,concluído
+1919,2025-04-16,Karina Silva Almeida,Rio de Janeiro,Esporte,Bicicleta Urbana,2,1499.90,pendente
+1124,2025-08-22,Paula Costa Silva,Brasília,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+765,2025-09-08,Lucas Gomes Costa,Porto Alegre,Livros,Livro de Dados,2,109.90,concluído
+1633,2025-04-01,Heitor Pereira Silva,Rio de Janeiro,Casa e Cozinha,Liquidificador,1,189.90,Concluído
+1714,2025-12-08,Otávio Rodrigues Gomes,Rio de Janeiro,Livros,Livro de Dados,2,109.90,concluído
+1499,2025-11-27,Carla Almeida Costa,Belo Horizonte,Esporte,Bicicleta Urbana,2,1499.90,concluído
+667,2025-12-31,Paula Costa Silva,Brasília,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+240,2025-07-27,Iara Silva Pereira,Brasília,Esporte,Tênis de Corrida,1,399.90,pendente
+1002,2025-05-27,Sofia Rodrigues Gomes,Rio de Janeiro,Eletrônicos,Caixa de Som,1,349.90,concluído
+686,2025-08-15,Sofia Oliveira Santos,Fortaleza,Esporte,Tapete de Yoga,3,119.90,concluído
+1614,2025-09-03,João Souza Souza,Brasília,Eletrônicos,Caixa de Som,1,349.90,concluído
+1454,2025-07-24,Lucas Oliveira Costa,Rio de Janeiro,Livros,Livro de Dados,1,109.90,concluído
+1401,2025-09-03,Lucas Oliveira Gomes,Curitiba,Esporte,Tênis de Corrida,1,399.90,concluído
+465,2025-05-10,Elisa Almeida Santos,Fortaleza,Casa e Cozinha,Air Fryer,1,429.90,pendente
+1515,2025-06-12,Maria Rodrigues Pereira,Rio de Janeiro,Livros,Livro de Python,3,89.90,pendente
+338,2025-05-10,Ana Gomes Almeida,Recife,Beleza,Secador de Cabelo,1,229.90,concluído
+1930,2025-06-04,Lucas Rodrigues Gomes,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+1362,2025-04-02,Sofia Souza Costa,Fortaleza,Casa e Cozinha,Air Fryer,3,429.90,concluído
+1128,2025-10-22,Karina Costa Oliveira,Porto Alegre,Casa e Cozinha,Cafeteira,1,279.90,concluído
+1914,2025-06-21,Felipe Oliveira Almeida,Recife,Casa e Cozinha,Jogo de Panelas,3,599.90,concluído
+522,2025-12-31,Karina Costa Gomes,Rio de Janeiro,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+9,2025-03-10,Karina Gomes Souza,Campinas,Esporte,Bicicleta Urbana,1,1499.90,Cancelado
+1179,2025-09-23,Bruno Almeida Costa,Curitiba,Beleza,Secador de Cabelo,2,229.90,concluído
+213,2025-06-18,João Almeida Costa,Recife,Livros,Livro de Dados,1,109.90,concluído
+1065,2025-07-06,Sofia Almeida Gomes,Campinas,Beleza,Secador de Cabelo,1,229.90,concluído
+86,2025-06-14,Rafael Costa Ferreira,Campinas,Casa e Cozinha,Jogo de Panelas,1,599.90,cancelado
+1115,2025-12-31,Lucas Santos Rodrigues,Porto Alegre,Eletrônicos,Caixa de Som,1,349.90,Concluído
+1027,2025-07-17,Lucas Ferreira Oliveira,São Paulo,Livros,Romance Nacional,3,49.90,concluído
+230,2025-05-28,Nina Silva Rodrigues,São Paulo,Eletrônicos,Smartwatch,1,499.90,concluído
+1804,2025-11-22,João Almeida Rodrigues,Campinas,Beleza,Perfume 100ml,1,319.90,concluído
+859,2025-04-25,Ana Costa Gomes,Curitiba,Esporte,Bicicleta Urbana,1,1499.90,cancelado
+1687,2025-04-09,Thiago Almeida Silva,São Paulo,Casa e Cozinha,Liquidificador,1,189.90,concluído
+168,2025-12-31,Heitor Oliveira Costa,Curitiba,Casa e Cozinha,Cafeteira,1,279.90,concluído
+812,2025-07-07,Carla Almeida Santos,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+1420,2025-08-12,Nina Ferreira Ferreira,Rio de Janeiro,Casa e Cozinha,Cafeteira,3,279.90,cancelado
+1689,2025-06-15,Elisa Gomes Costa,São Paulo,Esporte,Tênis de Corrida,1,399.90,cancelado
+422,2025-06-19,Diego Silva Costa,Brasília,Livros,Livro de Python,1,89.90,concluído
+1623,2025-09-07,Diego Rodrigues Oliveira,Brasília,Esporte,Halteres 10kg,2,249.90,CONCLUÍDO
+1672,2025-12-31,Iara Gomes Souza,Porto Alegre,Casa e Cozinha,Jogo de Panelas,1,599.90,Concluído
+286,2025-09-11,Elisa Pereira Santos,Fortaleza,Livros,Livro de Python,1,89.90,Concluído
+1175,2025-12-17,Vera Santos Ferreira,Porto Alegre,Esporte,Bicicleta Urbana,1,1499.90,Pendente
+1636,2025-09-04,Diego Rodrigues Santos,Recife,Casa e Cozinha,Jogo de Panelas,1,599.90,concluído
+1744,2025-02-10,Paula Santos Almeida,Belo Horizonte,Esporte,Tapete de Yoga,1,119.90,concluído
+327,2025-05-06,Karina Rodrigues Santos,Porto Alegre,Esporte,Tênis de Corrida,1,399.90,concluído
+1526,2025-05-18,Ana Rodrigues Oliveira,Brasília,Eletrônicos,Smartwatch,2,499.90,Cancelado
+1704,2025-07-31,Karina Costa Santos,Campinas,Casa e Cozinha,Liquidificador,2,189.90,CONCLUÍDO
+1296,2025-08-16,Ana Almeida Pereira,Porto Alegre,Casa e Cozinha,Air Fryer,1,429.90,cancelado
+1107,2025-09-03,Gabi Ferreira Ferreira,Belo Horizonte,Casa e Cozinha,Air Fryer,2,429.90,concluído
+700,2025-03-12,Diego Almeida Rodrigues,São Paulo,Livros,Livro de Dados,2,109.90,concluído
+1227,2025-08-26,Vera Pereira Ferreira,Porto Alegre,Beleza,Perfume 100ml,1,319.90,Cancelado
+298,2025-06-11,Felipe Gomes Almeida,Curitiba,Eletrônicos,Caixa de Som,1,349.90,CONCLUÍDO
+1281,2025-12-31,Carla Ferreira Costa,Belo Horizonte,Eletrônicos,Fone Bluetooth,1,199.90,concluído
+1038,2025-10-10,Paula Costa Silva,São Paulo,Eletrônicos,Fone Bluetooth,1,199.90,concluído
